@@ -4,10 +4,10 @@ Modalidade escolhida pelo grupo: **Resumo simples** (350 a 500 palavras, até 5 
 Os casos do Resumo expandido (CT-SUB-09 a 13) ficam como `Fora do escopo`.
 
 Legenda de status: `Não executado` · `Aprovado` · `Reprovado` · `Bloqueado` · `Fora do escopo`.
-Prioridade: A (alta) · M (média) · B (baixa). As colunas "Resultado obtido" e "Status" são preenchidas na execução
+Prioridade: A (ALTA) · M (MÉDIA) · B (BAIXA). As colunas "Resultado obtido" e "Status" são preenchidas na execução
 (veja [04-relatorio-execucao.md](04-relatorio-execucao.md)).
 
-## Navegação (RF01)
+## Navegação (RF01);
 
 | ID | Req. | Objetivo | Passos | Resultado esperado | Prio. | Status |
 |---|---|---|---|---|---|---|
@@ -21,7 +21,7 @@ Prioridade: A (alta) · M (média) · B (baixa). As colunas "Resultado obtido" e
 | CT-NAV-08 | RF01 | Links de redes sociais | Clicar nos ícones do topo | Abrem os perfis corretos (nova aba) | B | Não executado |
 | CT-NAV-09 | RF01 | Página inexistente | Acessar `/fadergs/sipe/xyz.php` | Mensagem de erro amigável (404), sem exibir erro técnico do servidor | M | Não executado |
 
-## Downloads (RF02)
+## Downloads (RF02);
 
 | ID | Req. | Objetivo | Passos | Resultado esperado | Prio. | Status |
 |---|---|---|---|---|---|---|
@@ -31,7 +31,7 @@ Prioridade: A (alta) · M (média) · B (baixa). As colunas "Resultado obtido" e
 | CT-DWN-04 | RF02 | Conteúdo dos modelos é de 2026 | Abrir os 3 arquivos | Mostram XIV SIPE / 2026, sem referência a edição anterior | M | Não executado |
 | CT-DWN-05 | RF02 | Botões "Baixar o modelo" da página inicial | Clicar nos 3 botões da seção Modelos | Mesmo arquivo do menu | B | Não executado |
 
-## Consistência de conteúdo (RNF04)
+## Consistência de conteúdo (RNF04);
 
 | ID | Req. | Objetivo | Passos | Resultado esperado | Prio. | Status |
 |---|---|---|---|---|---|---|
@@ -44,7 +44,7 @@ Prioridade: A (alta) · M (média) · B (baixa). As colunas "Resultado obtido" e
 | CT-CNT-07 | RNF04 | Prazo de encerramento: edital × site × comunicado | Comparar §13 do edital (09/11), site, e-mail ou comunicado de prorrogação (15/11) | Mesma data em todos; edital atualizado | A | Não executado |
 | CT-CNT-08 | RNF04 | PDF "Saiba mais" da home abre | Rolar a home até "SAIBA MAIS" e abrir o PDF incorporado | PDF carrega e é legível | M | Não executado |
 
-## Login (RF03)
+## Login (RF03);
 
 | ID | Req. | Objetivo | Passos | Dados | Resultado esperado | Prio. | Status |
 |---|---|---|---|---|---|---|---|
@@ -59,7 +59,7 @@ Prioridade: A (alta) · M (média) · B (baixa). As colunas "Resultado obtido" e
 | CT-LOG-09 | RF03 | Sair da conta (exploratório) | Clicar em sair, depois no botão voltar do navegador | — | Sessão encerrada; área logada não reabre | M | Não executado |
 | CT-LOG-10 | RF03 | Páginas internas sem login | Acessar URL interna sem estar logado | — | Redireciona para o login | M | Não executado |
 
-## Submissão (RF04 a RF10)
+## Submissão (RF04 a RF10);
 
 > Casos que enviam arquivo ao sistema só devem ser executados com o **trabalho real** do grupo ou em
 > ambiente de teste autorizado. Caso contrário, marcar como `Bloqueado`.
@@ -100,7 +100,7 @@ Prioridade: A (alta) · M (média) · B (baixa). As colunas "Resultado obtido" e
 | CT-SUB-31 | RF06 | Exploratório | Resumo sem as seções do modelo (Introdução, Metodologia, Resultados e Discussão, Considerações finais) | .docx de 350 palavras sem seções | Sistema aceita (validação é humana) ou alerta; registrar | B | Não executado |
 | CT-SUB-32 | RF06 | Exploratório | Modelo enviado com as instruções em vermelho/negrito não removidas | modelo sem editar | Sistema aceita (validação é humana) ou alerta; registrar | B | Não executado |
 
-## Responsividade, compatibilidade e outros (RNF01 a RNF05)
+## Responsividade, compatibilidade e outros (RNF01 a RNF05);
 
 | ID | Req. | Objetivo | Passos | Resultado esperado | Prio. | Status |
 |---|---|---|---|---|---|---|
