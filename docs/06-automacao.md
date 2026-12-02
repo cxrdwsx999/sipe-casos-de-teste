@@ -1,4 +1,4 @@
-# 06 — Automação dos testes (Java + Maven + JUnit 5 + Selenium)
+# 06 — Automação dos testes (Java + Maven + JUnit 5 + Selenium);
 
 Parte dos casos de [03-casos-de-teste.md](03-casos-de-teste.md) é executada por código. Os demais continuam **manuais**
 (principalmente a submissão, que mexe no sistema real).
@@ -9,14 +9,14 @@ Parte dos casos de [03-casos-de-teste.md](03-casos-de-teste.md) é executada por
 > do esperado (ex.: o menu não se chama exatamente "Início"). Isso é normal: antes de reportar bug, abra o site e
 > confirme se o problema está no site ou no teste. Ajustar um teste é um commit como qualquer outro (`test: ajusta ...`).
 
-## 1. Pré-requisitos
+## 1. Pré-requisitos;
 
 - **JDK 17 ou superior** (`java -version`)
 - **Maven 3.9+** (`mvn -version`)
 - **Google Chrome** (ou Firefox / Edge). O Selenium Manager baixa o driver sozinho.
 - **IDE** (opcional): IntelliJ IDEA ou Eclipse, abrindo a pasta como projeto Maven.
 
-## 2. Estrutura do código (`src/test/java/sipe/`)
+## 2. Estrutura do código (`src/test/java/sipe/`);
 
 | Classe | Função |
 |---|---|
@@ -68,7 +68,7 @@ Gerar os arquivos de valor limite do Resumo Simples: `mvn test-compile exec:java
 - `relatorios/tabela-resultados.md`: tabela pronta para colar em [04-relatorio-execucao.md](04-relatorio-execucao.md).
 - `target/surefire-reports/`: relatório bruto do Maven (não vai para o Git).
 
-## 5. Falhas esperadas (e o que elas significam)
+## 5. Falhas esperadas (e o que elas significam);
 
 Pela análise do HTML da home, **CT-ACE-02, CT-ACE-04 e CT-HTM-01 devem falhar**, porque o banner não tem `alt`, há links só com ícone
 e há IDs repetidos. Nesses casos a falha **é o resultado do teste**: o site tem o defeito. Reproduzam no navegador, tirem print
@@ -125,7 +125,7 @@ git add evidencias docs/04-relatorio-execucao.md
 git commit -m "test: registra primeira execucao automatizada"
 ```
 
-## 8. Ciclo de trabalho de cada integrante
+## 8. Ciclo de trabalho de cada integrante;
 
 1. `mvn test -Dtest=<Classe>` e olhar o resultado.
 2. Falhou? Abrir o site e **reproduzir à mão**.
