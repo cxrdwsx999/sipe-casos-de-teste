@@ -2,7 +2,7 @@
 
 Fontes: site (páginas Início, Edital, Local, Contatos) e Edital do XIV SIPE 2026 (PDF).
 
-## Requisitos funcionais
+## Requisitos funcionais;
 
 | ID | Requisito | Fonte |
 |---|---|---|
@@ -21,7 +21,7 @@ Fontes: site (páginas Início, Edital, Local, Contatos) e Edital do XIV SIPE 20
 | RF13 | Certificados são disponibilizados na plataforma | Edital §11 |
 | RF14 | A participação é gratuita (sem cobrança de taxa) | Edital §12 |
 
-### Regras adicionais do modelo oficial de Resumo Simples (MODELO_RESUMO_SIMPLES_2026.docx)
+### Regras adicionais do modelo oficial de Resumo Simples (MODELO_RESUMO_SIMPLES_2026.docx);
 
 | ID | Regra |
 |---|---|
@@ -32,7 +32,7 @@ Fontes: site (páginas Início, Edital, Local, Contatos) e Edital do XIV SIPE 20
 | RM05 | Palavras-chave: de três a cinco, separadas por ponto e vírgula, na mesma linha |
 | RM06 | Referências em ABNT, em ordem alfabética, apenas as citadas no texto |
 
-## Requisitos não funcionais
+## Requisitos não funcionais;
 
 | ID | Requisito |
 |---|---|
@@ -42,7 +42,7 @@ Fontes: site (páginas Início, Edital, Local, Contatos) e Edital do XIV SIPE 20
 | RNF04 | Informações do site e do edital devem ser consistentes entre si |
 | RNF05 | O site deve ser utilizável por teclado e ter contraste e textos alternativos adequados |
 
-## Pontos não especificados no edital (a verificar no sistema)
+## Pontos não especificados no edital (a verificar no sistema);
 
 Tamanho máximo de arquivo, campos obrigatórios do cadastro, política de senha, possibilidade de editar ou
 excluir uma submissão antes do prazo, e mensagens de erro. Os casos de teste correspondentes são
