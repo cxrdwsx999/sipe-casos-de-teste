@@ -96,9 +96,3 @@ independentemente da ordem de exibição do GitHub.
 -   **CT-DWN-04:** Download e abertura dos documentos disponibilizados.
 -   **CT-DWN-05:** Verificação da identificação da edição XIV SIPE
     FADERGS 2026 nos documentos.
-
-## Observação
-
-As evidências documentam a execução dos testes manuais. Os resultados
-individuais (aprovado, reprovado ou bloqueado) devem ser registrados no
-arquivo `04-relatorio-execucao.md`.
