@@ -8,9 +8,9 @@ Trabalho semestral da disciplina de Teste de Software.
 
 ### Integrantes
 
-- Gabriel Cardoso Possamai
-- Breno Paiva Pinter
 - Arthur Marques Sartori
+- Breno Paiva Pinter
+- Gabriel Cardoso Possamai
 
 **Professor(es):**
 - Adalto Selau Sparremberger
