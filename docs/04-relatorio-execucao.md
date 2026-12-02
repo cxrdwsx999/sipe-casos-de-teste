@@ -1,4 +1,4 @@
-# 04 - Relatório de execução
+# 04 - Relatório de execução;
 
 ## Informações gerais
 
@@ -12,7 +12,7 @@
 | Visão do site       | Visitante (sem login)                                                                                                                                 |
 | Reexecução          | 01/12/2026, em outro computador (Windows, Chrome versão 158.0.8127.38): resultado idêntico ao de 27/11, com 31 execuções, 3 reprovadas e 3 ignoradas. |
 
-## Resumo da execução automatizada (Chrome)
+## Resumo da execução automatizada (Chrome);
 
 | **Status** | **Execuções** |
 | ---------- | ------------- |
@@ -23,7 +23,7 @@
 
 O CT-RSP-01 roda três vezes (360, 768 e 1280 px), por isso são 31 execuções para 29 casos de teste. Os 3 ignorados dependem de variáveis de ambiente ou de uma condição do site (veja a tabela).
 
-## Resultado por caso (automatizado)
+## Resultado por caso (automatizado);
 
 | **ID**              | **Resultado obtido**                                                                                                  | **Status** | **Evidência**     | **Issue** |
 | ------------------- | --------------------------------------------------------------------------------------------------------------------- | ---------- | ----------------- | --------- |
@@ -97,7 +97,7 @@ As evidências destes testes estão armazenadas em `docs/07-evidencias/gabriel/`
 
 ### Testes manuais — Breno Paiva Pinter
 
-#### Teste de consistência: Reprovado — Breno Paiva Pinter
+#### Teste de consistência: Reprovado — Breno Paiva Pinter;
 
 | **ID**    | **Resultado obtido**                                                                                                                                                                                    | **Status**               | **Defeito**  |
 | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------ | ------------ |
@@ -106,7 +106,7 @@ As evidências destes testes estão armazenadas em `docs/07-evidencias/gabriel/`
 | CT-CNT-06 | Verificação dos links presentes nos documentos, com 2 erros registrados.                                                                                                                                | Reprovado                | —            |
 | CT-CNT-07 | Datas conferidas manualmente no cronograma do edital. As submissões encerram em 09/11 e o período de avaliação começa em 09/11.                                                                         | Verificado, com ressalva | #11          |
 
-#### Teste de downloads — Breno Paiva Pinter
+#### Teste de downloads — Breno Paiva Pinter;
 
 | **ID**    | **Resultado obtido**                                                                                                  | **Status** | **Defeito** |
 | --------- | --------------------------------------------------------------------------------------------------------------------- | ---------- | ----------- |
