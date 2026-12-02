@@ -1,4 +1,4 @@
-# 05 — Guia Git: sequência de commits
+# 05 — Guia Git: sequência de commits;
 
 Um commit por etapa, com mensagens no padrão `tipo: descrição`.
 
