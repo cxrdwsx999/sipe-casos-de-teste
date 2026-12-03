@@ -104,13 +104,14 @@ A ocorrência segue aberta. Falta evidência do ambiente de Breno, e a causa té
 |:---|:---|:---:|
 | CT-RSP-03 | Layout organizado em tablet emulado a 768 px. | Aprovado |
 | CT-RSP-04 | O conteúdo se adaptou à rotação do celular. | Aprovado |
+| CT-CMP-01 | Sequência CT-NAV-01 a CT-NAV-08 executada manualmente e aprovada no Chrome. | Aprovado |
 | CT-CMP-02 | Sequência CT-NAV-01 a CT-NAV-08 aprovada no Firefox. | Aprovado |
 | CT-CMP-03 | Sequência CT-NAV-01 a CT-NAV-08 aprovada no Edge. | Aprovado |
 | CT-CMP-04 | Sequência CT-NAV-01 a CT-NAV-08 aprovada no Opera GX. | Aprovado |
 | CT-ACE-03 | Verificação de contraste com Lighthouse aprovada. | Aprovado |
 | CT-HTM-02 | O Nu HTML Checker apontou erros de marcação na página inicial, incluindo uso de `aria-labelledby` em um `div` (linha 85) e duplicação do ID `navbarDropdown` (linha 97). | Reprovado |
 
-O ID duplicado também está documentado na [Issue #3](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/3).
+As [evidências da rodada de Arthur](docs/07-evidencias/Arthur%20S/) incluem a captura da página inicial no Chrome e o resultado do validador HTML. O ID duplicado também está documentado na [Issue #3](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/3).
 
 ---
 
@@ -160,7 +161,6 @@ Nem todos os casos planejados puderam ser executados durante o desenvolvimento d
 | Grupo | Casos de teste | Situação |
 |:---|:---|:---|
 | Login | CT-LOG-02 e CT-LOG-03 | Ignorados na automação por falta da configuração necessária. A verificação manual de dados inválidos foi registrada separadamente. |
-| Compatibilidade | CT-CMP-01 | Verificação manual dedicada no Chrome sem confirmação. |
 | Submissão | CT-SUB-01 a CT-SUB-08 e CT-SUB-14 a CT-SUB-32 | Bloqueados por dependerem do prazo, de acesso ao sistema real ou das condições de uma submissão real. |
 | Submissão | CT-SUB-09 a CT-SUB-13 | Fora do escopo da modalidade escolhida pelo grupo. |
 
