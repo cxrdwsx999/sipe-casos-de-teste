@@ -1,80 +1,101 @@
+
 # 04 - Relatório de execução
 
 ## Informações gerais
 
 | **Item** | **Valor** |
-| -------- | --------- |
-| Data de execução | 27/11/2026 |
-| Executado por | Gabriel Cardoso Possamai |
-| Navegador | Google Chrome, modo sem janela (versão: 157.0.8103.79) |
+|---|---|
+| Data da execução inicial | 27/11/2026 |
+| Responsável pela execução automatizada inicial | Gabriel Cardoso Possamai |
+| Responsáveis pelos testes manuais | Gabriel Cardoso Possamai e Breno Paiva Pinter |
+| Navegador da execução automatizada | Google Chrome, modo sem janela (versão 157.0.8103.79) |
+| Navegadores utilizados nos testes manuais | Google Chrome e Opera GX |
 | Sistema operacional | Windows |
-| Forma de execução | Automatizada (Java 17+, Maven, JUnit 5, Selenium), no IntelliJ IDEA, e manual para os casos de consistência, downloads e login |
+| Forma de execução | Automatizada (Java 17+, Maven, JUnit 5 e Selenium), no IntelliJ IDEA, e manual |
 | Visão do site | Visitante (sem login) |
-| Reexecução | 01/12/2026, em outro computador (Windows, Chrome versão 158.0.8127.38): resultado idêntico ao de 27/11, com 31 execuções, 3 reprovadas e 3 ignoradas. |
+| Reexecução | 01/12/2026, em outro computador (Windows, Chrome versão 158.0.8127.38), apresentando os mesmos resultados da execução inicial. |
+
+---
 
 ## Resumo da execução automatizada (Chrome)
 
 | **Status** | **Execuções** |
-| ---------- | ------------- |
+|---|---:|
 | Aprovado | 25 |
 | Reprovado | 3 |
 | Ignorado | 3 |
 | **Total** | **31** |
 
-O CT-RSP-01 roda três vezes (360, 768 e 1280 px), por isso são 31 execuções para 29 casos de teste. Os 3 ignorados dependem de variáveis de ambiente ou de uma condição do site (veja a tabela).
+O CT-RSP-01 é executado em três larguras de tela (360, 768 e 1280 px), totalizando 31 execuções para 29 casos de teste.
+
+Os três casos ignorados dependem de variáveis de ambiente ou de uma condição específica do site.
+
+---
 
 ## Resultado por caso (automatizado)
 
 | **ID** | **Resultado obtido** | **Status** | **Evidência** | **Issue** |
-| ------ | -------------------- | ---------- | ------------- | --------- |
-| CT-ACE-01 | Teclado alcança os elementos da página | Aprovado | — | — |
-| CT-ACE-02 | Imagem sem atributo alt: banner_xiv_sipe.png | Reprovado | Anexo na Issue #1 | #1 |
-| CT-ACE-04 | Links sem texto, aria-label ou title: redes sociais (Twitter, Facebook, LinkedIn, Instagram) e botão "voltar ao topo" | Reprovado | Anexo na Issue #2 | #2 |
-| CT-CNT-01 | Numeração "XIV" consistente | Aprovado | — | — |
-| CT-CNT-02 | Datas 23 a 27 de novembro presentes | Aprovado | — | — |
-| CT-CNT-04 | Edital acessível (texto ou PDF) | Aprovado | — | — |
-| CT-CNT-07 | Nenhuma das datas (09/11 e 15/11) aparece no texto da home e do edital; teste ignorado | Ignorado | — | — |
-| CT-CNT-08 | PDF "Saiba mais" abre e é um PDF válido | Aprovado | — | — |
-| CT-DES-01 | Carregamento abaixo de 3 s | Aprovado | — | — |
-| CT-DWN-01 | Modelo de Resumo Simples baixa e é .docx válido | Aprovado | — | — |
-| CT-DWN-02 | Modelo de Resumo Expandido baixa e é .docx válido | Aprovado | — | — |
-| CT-DWN-03 | Modelo de Pôster baixa e é .pptx válido | Aprovado | — | — |
-| CT-HTM-01 | IDs repetidos: navbarDropdown e sobre | Reprovado | Anexo na Issue #3 | #3 |
-| CT-LOG-01 | Tela de login abre, com campo de senha | Aprovado | — | — |
-| CT-LOG-02 | Variável SIPE_EMAIL não definida (login válido não executado) | Ignorado | — | — |
-| CT-LOG-03 | Variável SIPE_TENTAR_LOGIN_INVALIDO não definida | Ignorado | — | — |
-| CT-LOG-05 | Campos vazios são validados | Aprovado | — | — |
-| CT-LOG-06 | E-mail inválido não é aceito | Aprovado | — | — |
-| CT-LOG-07 | Senha mascarada (type=password) | Aprovado | — | — |
-| CT-NAV-01 | Página inicial carrega, com "XIV SIPE" | Aprovado | — | — |
-| CT-NAV-02 | Menu Início | Aprovado | — | — |
-| CT-NAV-03 | Menu Edital | Aprovado | — | — |
-| CT-NAV-04 | Menu Local | Aprovado | — | — |
-| CT-NAV-05 | Menu Contatos | Aprovado | — | — |
-| CT-NAV-06 | Edições anteriores 2022, 2023 e 2024 abrem | Aprovado | — | — |
-| CT-NAV-09 | Página inexistente retorna 404 sem erro técnico | Aprovado | — | — |
-| CT-RSP-01 (1280 px) | Sem rolagem horizontal | Aprovado | — | — |
-| CT-RSP-01 (360 px) | Sem rolagem horizontal | Aprovado | — | — |
-| CT-RSP-01 (768 px) | Sem rolagem horizontal | Aprovado | — | — |
-| CT-RSP-02 | Menu acessível em tela pequena | Aprovado | — | — |
-| CT-SEG-01 | HTTP redireciona para HTTPS | Aprovado | — | — |
+|---|---|---|---|---|
+| CT-ACE-01 | Teclado alcança os elementos da página. | Aprovado | — | — |
+| CT-ACE-02 | Imagem sem atributo alt: banner_xiv_sipe.png. | Reprovado | Anexo na Issue #1 | #1 |
+| CT-ACE-04 | Links sem texto, aria-label ou title: redes sociais e botão "voltar ao topo". | Reprovado | Anexo na Issue #2 | #2 |
+| CT-CNT-01 | Numeração "XIV" consistente. | Aprovado | — | — |
+| CT-CNT-02 | Datas de 23 a 27 de novembro presentes. | Aprovado | — | — |
+| CT-CNT-04 | Edital acessível em texto ou PDF. | Aprovado | — | — |
+| CT-CNT-07 | As datas 09/11 e 15/11 não foram identificadas pelo teste automatizado. | Ignorado | — | — |
+| CT-CNT-08 | PDF "Saiba mais" abre e apresenta formato válido. | Aprovado | — | — |
+| CT-DES-01 | Carregamento abaixo de 3 segundos. | Aprovado | — | — |
+| CT-DWN-01 | Modelo de Resumo Simples baixa e apresenta formato .docx válido. | Aprovado | — | — |
+| CT-DWN-02 | Modelo de Resumo Expandido baixa e apresenta formato .docx válido. | Aprovado | — | — |
+| CT-DWN-03 | Modelo de Pôster baixa e apresenta formato .pptx válido. | Aprovado | — | — |
+| CT-HTM-01 | IDs repetidos: navbarDropdown e sobre. | Reprovado | Anexo na Issue #3 | #3 |
+| CT-LOG-01 | Tela de login abre com campo de senha. | Aprovado | — | — |
+| CT-LOG-02 | Variável SIPE_EMAIL não definida. Login válido não executado. | Ignorado | — | — |
+| CT-LOG-03 | Variável SIPE_TENTAR_LOGIN_INVALIDO não definida. | Ignorado | — | — |
+| CT-LOG-05 | Campos vazios são validados. | Aprovado | — | — |
+| CT-LOG-06 | E-mail inválido não é aceito. | Aprovado | — | — |
+| CT-LOG-07 | Senha mascarada (type=password). | Aprovado | — | — |
+| CT-NAV-01 | Página inicial carrega com a identificação "XIV SIPE". | Aprovado | — | — |
+| CT-NAV-02 | Menu Início funciona corretamente. | Aprovado | — | — |
+| CT-NAV-03 | Menu Edital funciona corretamente. | Aprovado | — | — |
+| CT-NAV-04 | Menu Local funciona corretamente. | Aprovado | — | — |
+| CT-NAV-05 | Menu Contatos funciona corretamente. | Aprovado | — | — |
+| CT-NAV-06 | Edições anteriores de 2022, 2023 e 2024 abrem corretamente. | Aprovado | — | — |
+| CT-NAV-09 | Página inexistente retorna 404 sem apresentar erro técnico. | Aprovado | — | — |
+| CT-RSP-01 (1280 px) | Sem rolagem horizontal. | Aprovado | — | — |
+| CT-RSP-01 (360 px) | Sem rolagem horizontal. | Aprovado | — | — |
+| CT-RSP-01 (768 px) | Sem rolagem horizontal. | Aprovado | — | — |
+| CT-RSP-02 | Menu acessível em tela pequena. | Aprovado | — | — |
+| CT-SEG-01 | HTTP redireciona para HTTPS. | Aprovado | — | — |
 
-As evidências das três reprovações automatizadas estão anexadas nas Issues #1, #2 e #3. Os demais casos foram aprovados, e a execução pode ser reproduzida com `mvn test`, que gera os prints na pasta evidencias/ (não versionada).
+As evidências das três reprovações automatizadas estão anexadas nas Issues #1, #2 e #3.
+
+A execução pode ser reproduzida utilizando o comando:
+
+```bash
+mvn test
+```
+
+As evidências geradas durante a execução automatizada são armazenadas na pasta local `evidencias/`, que não é versionada no Git.
+
+---
 
 ## Resultados dos testes manuais
 
 ### Testes de navegação e documentos — Gabriel Cardoso Possamai
 
-As evidências destes testes estão armazenadas em `docs/07-evidencias/gabriel/`, com arquivos numerados de 1 a 14.
+Os testes foram realizados utilizando o navegador Google Chrome.
+
+As evidências estão armazenadas em `docs/07-evidencias/gabriel/`, com arquivos numerados de 1 a 14.
 
 | **ID** | **Resultado obtido** | **Status** | **Evidências** |
 |---|---|---|---|
 | CT-NAV-07 | Verificação do retorno à página inicial por meio do logotipo ou título do evento. | Aprovado* | Arquivo 1 |
 | CT-NAV-08 | Verificação dos links das redes sociais: Instagram, LinkedIn, Facebook e X (Twitter). | Aprovado* | Arquivos 2 a 6 |
-| CT-DWN-04 | Edital e modelos de pôster, Resumo Simples e Resumo Expandido baixados e abertos da forma correta. Os links direcionaram para os arquivos e locais corretos. | Aprovado | Arquivos 7 a 10 |
-| CT-DWN-05 | Edital, modelo de Resumo Simples, modelo de Resumo Expandido e modelo de pôster correspondem todos à edição de 2026 (XIV SIPE FADERGS 2026). | Aprovado | Arquivos 11 a 14 |
+| CT-DWN-04 | Edital e modelos de Pôster, Resumo Simples e Resumo Expandido baixados e abertos corretamente. Os links direcionaram para os respectivos documentos. | Aprovado | Arquivos 7 a 10 |
+| CT-DWN-05 | O edital e todos os modelos apresentam identificação correspondente à edição de 2026 do XIV SIPE FADERGS. | Aprovado | Arquivos 11 a 14 |
 
-\* Os resultados de navegação devem corresponder ao que está demonstrado nas capturas de tela.
+\* Resultados registrados conforme a execução manual, com evidências disponíveis para conferência.
 
 #### Relação das evidências — Gabriel
 
@@ -87,87 +108,190 @@ As evidências destes testes estão armazenadas em `docs/07-evidencias/gabriel/`
 | 5 | `5-CT-NAV-08 X.png` | Destino do link do X (Twitter). |
 | 6 | `6-CT-NAV-08 ICONES.png` | Registro dos ícones de redes sociais disponíveis no site. |
 | 7 | `7-CT-DWN-04 EDITAL.png` | Download e abertura do edital. |
-| 8 | `8-CT-DWN-04 POSTER.png` | Download e abertura do modelo de pôster. |
+| 8 | `8-CT-DWN-04 POSTER.png` | Download e abertura do modelo de Pôster. |
 | 9 | `9-CT-DWN-04 RESUMO EXPANDIDO.png` | Download e abertura do modelo de Resumo Expandido. |
 | 10 | `10-CT-DWN-04 RESUMO SIMPLES.png` | Download e abertura do modelo de Resumo Simples. |
 | 11 | `11-CT-DWN-05 EDITAL.png` | Verificação da edição no edital. |
 | 12 | `12-CT-DWN-05 RESUMO SIMPLES.png` | Verificação da edição no modelo de Resumo Simples. |
 | 13 | `13-CT-DWN-05 RESUMO EXPANDIDO.png` | Verificação da edição no modelo de Resumo Expandido. |
-| 14 | `14-CT-DWN-05 POSTER.png` | Verificação da edição no modelo de pôster. |
+| 14 | `14-CT-DWN-05 POSTER.png` | Verificação da edição no modelo de Pôster. |
+
+---
 
 ### Testes manuais — Breno Paiva Pinter
 
-#### Teste de consistência: Reprovado — Breno Paiva Pinter
+#### Testes de consistência
 
 | **ID** | **Resultado obtido** | **Status** | **Defeito** |
-| ------ | -------------------- | ---------- | ----------- |
-| CT-CNT-03 | Exigências do edital conferidas. As exigências correspondentes no modelo não puderam ser comparadas, pois os modelos não abrem. As categorias estão com nomes diferentes entre o §3 e o §4.1 do edital. | Reprovado | #4, #11 |
-| CT-CNT-05 | Trecho do edital analisado, com 6 erros de escrita e clareza. O trecho analisado do modelo não pôde ser verificado, pois o arquivo não abre. | Reprovado | #5 a #10 |
-| CT-CNT-06 | Verificação dos links presentes nos documentos, com 2 erros registrados. | Reprovado | — |
-| CT-CNT-07 | Datas conferidas manualmente no cronograma do edital. As submissões encerram em 09/11 e o período de avaliação começa em 09/11. | Verificado, com ressalva | #10 |
+|---|---|---|---|
+| CT-CNT-03 | Exigências do edital conferidas. As exigências correspondentes nos modelos não puderam ser comparadas devido aos problemas de abertura dos arquivos no ambiente utilizado. As categorias apresentam nomes diferentes entre as seções 3 e 4.1 do edital. | Reprovado | #4, #11 |
+| CT-CNT-05 | Foram identificados problemas de escrita, clareza e consistência no edital. A análise dos modelos foi limitada pelos problemas de abertura dos arquivos. | Reprovado | #5 a #10 |
+| CT-CNT-06 | Foram registrados dois erros durante a verificação dos links dos documentos, possivelmente relacionados aos problemas de abertura dos modelos de Resumo Simples e Resumo Expandido. | Reprovado | #11 (associação a confirmar) |
+| CT-CNT-07 | Datas conferidas manualmente no cronograma do edital. O encerramento das submissões e o início do período de avaliação estão previstos para 09/11. | Verificado com ressalva | #10 |
 
-#### Teste de downloads — Breno Paiva Pinter
+#### Testes de downloads
 
 | **ID** | **Resultado obtido** | **Status** | **Defeito** |
-| ------ | -------------------- | ---------- | ----------- |
-| CT-DWN-04 | Os modelos de Resumo Simples e Resumo Expandido (.docx) são baixados normalmente, mas não abrem em nenhum aplicativo. | Reprovado | #11 |
+|---|---|---|---|
+| CT-DWN-04 | Os modelos de Resumo Simples e Resumo Expandido (.docx) foram baixados utilizando Opera GX, mas apresentaram problemas de abertura no ambiente utilizado. | Reprovado | #11 |
 
-Observação: CT-DWN-01 e CT-DWN-02 (automatizados) aprovam esses mesmos arquivos porque conferem apenas se o download ocorre e se o formato é um .docx válido. A abertura manual mostrou que os arquivos não podem ser usados. O teste automatizado não detecta esse problema.
+#### Comparação dos resultados de downloads
 
-#### Teste de login: Aprovado — Breno Paiva Pinter
+Os testes automatizados CT-DWN-01 e CT-DWN-02 foram aprovados, pois verificam se o download ocorre corretamente e se os arquivos apresentam formato .docx válido.
 
-| **#** | **Passo** | **Status** |
-| ----- | --------- | ---------- |
-| 1 | Acessar a área de login | Aprovado |
-| 2 | Verificar se os campos estão funcionando | Aprovado |
-| 3 | Conferir as mensagens apresentadas para dados inválidos | Aprovado |
-| 4 | Verificar se existe opção de recuperação de senha | Aprovado |
-| 5 | Conferir se os botões e links funcionam | Aprovado |
+Durante os testes manuais, foram observados resultados diferentes entre os ambientes utilizados:
 
-- Mensagem exibida para dados inválidos: "Usuário não foi encontrado! Verifique seu cpf/email e senha."
-- Opção de recuperação de senha disponível: "Esqueci minha senha..."
+| **Responsável** | **Navegador** | **Resultado** |
+|---|---|---|
+| Gabriel Cardoso Possamai | Google Chrome | Todos os documentos foram baixados e abertos corretamente. |
+| Breno Paiva Pinter | Opera GX | Os modelos de Resumo Simples e Resumo Expandido foram baixados, mas apresentaram problemas de abertura. |
+
+A ocorrência foi registrada na Issue #11 como uma possível incompatibilidade relacionada ao navegador utilizado.
+
+A causa técnica ainda não foi confirmada, pois os testes foram realizados em ambientes diferentes.
+
+Os resultados individuais foram mantidos para representar corretamente as condições observadas durante cada execução.
+
+Os dois erros registrados no CT-CNT-06 podem estar relacionados à mesma ocorrência. Essa associação necessita de confirmação, uma vez que os problemas de abertura dos arquivos não comprovam, por si só, falhas nos links.
+
+#### Testes de login
+
+| **Nº** | **Passo** | **Status** |
+|---:|---|---|
+| 1 | Acessar a área de login. | Aprovado |
+| 2 | Verificar se os campos estão funcionando. | Aprovado |
+| 3 | Conferir as mensagens apresentadas para dados inválidos. | Aprovado |
+| 4 | Verificar se existe opção de recuperação de senha. | Aprovado |
+| 5 | Conferir se os botões e links funcionam. | Aprovado |
+
+**Mensagem exibida para dados inválidos:**
+
+> Usuário não foi encontrado! Verifique seu cpf/email e senha.
+
+**Opção de recuperação de senha disponível:**
+
+> Esqueci minha senha...
+
+Os testes manuais de login apresentaram resultados satisfatórios nas funcionalidades verificadas.
+
+---
 
 ## Defeitos encontrados
 
-| **#** | **Defeito** | **Caso** | **Severidade** | **Issue** |
-| ----- | ----------- | -------- | -------------- | --------- |
-| 1 | O banner principal da home não tem texto alternativo (alt). | CT-ACE-02 | Média | #1 |
-| 2 | Links só com ícone (redes sociais e "voltar ao topo") não têm nome acessível. | CT-ACE-04 | Média | #2 |
-| 3 | IDs repetidos no HTML (navbarDropdown 2x e sobre 3x); o menu "Edições Anteriores" aponta, por aria-labelledby, para o botão do menu "Modelos". | CT-HTM-01 | Baixa | #3 |
-| 4 | Categorias com nomes diferentes (§4.1). O §3 define Pesquisa científica, Extensão universitária e Ensino e práticas pedagógicas, mas o §4.1 cita "Projeto Científico, Projeto Aplicado e Projeto de Extensão". Ensino e práticas pedagógicas fica sem menção, e não fica claro se pode usar resumo simples. | CT-CNT-03 | Média | #4 |
-| 5 | Contradição entre as seções 7 e 8. A seção 7 diz que os trabalhos "aprovados" serão apresentados oralmente, e a seção 8 diz que a aprovação não garante a seleção. A seção 7 deveria falar em "trabalhos selecionados". | CT-CNT-05 | Média | #5 |
-| 6 | Cronograma: "Envio das apresentações em PDF pelos trabalhos selecionados". Quem envia são os autores, então o correto seria "pelos(as) autores(as) dos trabalhos selecionados". | CT-CNT-05 | Baixa | #6 |
-| 7 | Flexão de gênero inconsistente. O edital usa "O(a) orientador(a)", mas também "Os autores(as)" nas seções 7, 9 e 14. O paralelo seria "Os(As) autores(as)". | CT-CNT-05 | Baixa | #7 |
-| 8 | Repetição. A frase sobre apresentação por "um(a) ou até dois(duas) autores(as)" aparece quase igual nas seções 8 e 11. Dá para manter só na 8 e remeter a ela na 11. | CT-CNT-05 | Baixa | #8 |
-| 9 | Ambiguidade (seção 5). O edital limita o trabalho a "até seis autores(as)" e diz que o orientador "poderá integrar a lista", sem deixar claro se ele conta dentro desses seis. | CT-CNT-05 | Baixa | #9 |
-| 10 | Datas sobrepostas (cronograma). As submissões encerram em 09/11 e o período de avaliação começa em 09/11. Vale deixar claro que o prazo vai até o fim do dia 09/11. | CT-CNT-05, CT-CNT-07 | Baixa | #10 |
-| 11 | Os modelos de Resumo Simples e Resumo Expandido (.docx) baixam, mas não abrem pelo navegador Opera Gx, o que impede a submissão conforme o edital. | CT-DWN-04, CT-CNT-03 | Média | #11 |
+Durante a execução dos testes automatizados e manuais, foram registradas 11 ocorrências no GitHub.
 
-## Casos ainda não executados (manuais)
+| **Nº** | **Defeito** | **Caso de teste** | **Severidade** | **Issue** |
+|---:|---|---|---|---|
+| 1 | O banner principal da página inicial não possui texto alternativo (alt). | CT-ACE-02 | Média | [#1](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/1) |
+| 2 | Links representados somente por ícones, incluindo redes sociais e botão "voltar ao topo", não possuem nome acessível. | CT-ACE-04 | Média | [#2](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/2) |
+| 3 | IDs repetidos no HTML: navbarDropdown aparece duas vezes e sobre aparece três vezes. O menu "Edições Anteriores" aponta, por aria-labelledby, para o botão do menu "Modelos". | CT-HTM-01 | Baixa | [#3](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/3) |
+| 4 | Categorias com nomes diferentes entre as seções 3 e 4.1 do edital. A seção 3 apresenta Pesquisa Científica, Extensão Universitária e Ensino e Práticas Pedagógicas, enquanto a seção 4.1 apresenta Projeto Científico, Projeto Aplicado e Projeto de Extensão. | CT-CNT-03 | Média | [#4](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/4) |
+| 5 | Contradição entre as seções 7 e 8 do edital. A seção 7 informa que os trabalhos aprovados serão apresentados oralmente, enquanto a seção 8 informa que a aprovação não garante a seleção. | CT-CNT-05 | Média | [#5](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/5) |
+| 6 | O cronograma apresenta a expressão "Envio das apresentações em PDF pelos trabalhos selecionados", atribuindo a ação aos trabalhos em vez dos autores. | CT-CNT-05 | Baixa | [#6](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/6) |
+| 7 | Flexão de gênero inconsistente no edital, utilizando expressões como "O(a) orientador(a)" e "Os autores(as)" sem padronização. | CT-CNT-05 | Baixa | [#7](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/7) |
+| 8 | Repetição da informação sobre a quantidade de autores responsáveis pela apresentação nas seções 8 e 11 do edital. | CT-CNT-05 | Baixa | [#8](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/8) |
+| 9 | A seção 5 do edital limita o trabalho a seis autores, mas não esclarece se o orientador está incluído nesse limite. | CT-CNT-05 | Baixa | [#9](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/9) |
+| 10 | O encerramento das submissões e o início das avaliações estão previstos para a mesma data (09/11), sem esclarecimento dos horários. | CT-CNT-05, CT-CNT-07 | Baixa | [#10](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/10) |
+| 11 | Os modelos de Resumo Simples e Resumo Expandido apresentaram problemas de abertura no ambiente que utilizava Opera GX. No ambiente com Google Chrome, os documentos abriram corretamente. Possível incompatibilidade, com causa técnica ainda não confirmada. | CT-DWN-04, CT-CNT-03 e possível relação com CT-CNT-06 | Média | [#11](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/11) |
 
-| **Grupo** | **Casos** | **Observação** |
-| --------- | --------- | -------------- |
-| Login | CT-LOG-02 e CT-LOG-03 | Exigem conta própria. |
-| Responsividade | CT-RSP-03, CT-RSP-04 | Tablet e rotação do celular. |
-| Compatibilidade | CT-CMP-01, 02, 03 | Repetir a suíte em Firefox e Edge (-Dbrowser=firefox e -Dbrowser=edge). |
-| Qualidade | CT-ACE-03, CT-HTM-02 | Lighthouse e validador W3C. |
-| Submissão | CT-SUB-01 a 32 | Bloqueado: o prazo de submissão do SIPE já encerrou e não foram criadas submissões de teste no sistema real. |
+### Classificação por severidade
+
+| **Severidade** | **Quantidade** |
+|---|---:|
+| Alta | 0 |
+| Média | 5 |
+| Baixa | 6 |
+| **Total** | **11** |
+
+As classificações representam a avaliação realizada pelo grupo considerando o impacto das ocorrências identificadas.
+
+Algumas ocorrências estão relacionadas à clareza e à padronização das informações do edital, enquanto outras afetam aspectos técnicos e de acessibilidade do site.
+
+---
+
+## Evidências dos testes
+
+As evidências foram organizadas nas respectivas Issues e nos diretórios de documentação do projeto.
+
+| **Localização** | **Conteúdo** |
+|---|---|
+| Issues #1 a #3 | Registros dos defeitos encontrados durante os testes automatizados. |
+| Issues #4 a #10 | Registros das inconsistências encontradas no edital. |
+| Issue #11 | Registro do problema de abertura dos modelos no ambiente com Opera GX. |
+| `docs/07-evidencias/gabriel/` | Evidências dos testes manuais de navegação e documentos. |
+| `docs/07-evidencias/` | Diretório destinado à organização das evidências dos testes manuais. |
+| `evidencias/` | Diretório local destinado às evidências geradas pela automação. |
+
+As Issues podem ser consultadas na aba [Issues do repositório](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues).
+
+---
+
+## Casos de teste não executados e bloqueados
+
+Alguns casos de teste previstos no planejamento não foram executados ou ficaram bloqueados devido às condições encontradas durante o desenvolvimento do trabalho.
+
+| **Grupo** | **Casos de teste** | **Status** | **Observação** |
+|---|---|---|---|
+| Login | CT-LOG-02 | Não executado | Depende de credenciais válidas e configuração das variáveis de ambiente. |
+| Login | CT-LOG-03 | Ignorado na automação | A variável necessária para a execução não foi definida. A verificação manual de dados inválidos foi realizada separadamente. |
+| Responsividade | CT-RSP-03 e CT-RSP-04 | Não executados | Verificações específicas em tablet e rotação do celular. |
+| Compatibilidade | CT-CMP-01, CT-CMP-02 e CT-CMP-03 | Parcialmente verificado | A suíte automatizada foi executada no Google Chrome. As execuções em Firefox e Edge não foram realizadas. |
+| Qualidade | CT-ACE-03 | Não executado | Verificação de acessibilidade utilizando Lighthouse. |
+| Qualidade | CT-HTM-02 | Não executado | Verificação utilizando o validador HTML do W3C. |
+| Submissão | CT-SUB-01 a CT-SUB-32 | Bloqueados | O prazo de submissão do SIPE foi encerrado e não foram criadas submissões de teste no sistema real. |
+
+Os testes não executados e bloqueados não foram contabilizados como aprovados.
+
+---
 
 ## Pontos verificados na análise
 
-- **Edição do evento:** confirmada a numeração "XIV" (CT-CNT-01 aprovado).
-- **Categorias:** a home segue o §3 do edital, mas o modelo de Resumo Simples e o §4.1 usam outros nomes (defeito #4).
-- **Prazo:** o teste automático foi ignorado, porque as datas não aparecem no texto da home. A verificação manual no edital encontrou sobreposição em 09/11 (defeito #10).
-- **Página do edital:** acessível (CT-CNT-04 aprovado).
-- **Modelos de resumo:** baixam, mas não abrem (defeito #11).
-- **Tela de login:** o botão "Entrar" leva à tela de login, com campo de senha mascarado e validação de campos (CT-LOG-01, 05, 06 e 07 aprovados). O teste manual de login também foi aprovado.
+- **Edição do evento:** confirmada a numeração "XIV" e a correspondência dos documentos à edição de 2026, conforme os casos CT-CNT-01 e CT-DWN-05.
+
+- **Categorias:** foram identificadas inconsistências entre as categorias apresentadas nas seções 3 e 4.1 do edital, registradas na Issue #4.
+
+- **Prazo:** a verificação manual identificou que o encerramento das submissões e o início das avaliações estão previstos para a mesma data, sem esclarecimento dos horários. A ocorrência foi registrada na Issue #10.
+
+- **Página do edital:** apresentou acesso, download e abertura adequados no ambiente com Google Chrome.
+
+- **Modelos de resumo:** foram baixados e abertos corretamente no ambiente com Google Chrome, mas apresentaram problemas de abertura no ambiente com Opera GX. A ocorrência foi registrada na Issue #11.
+
+- **Links dos documentos:** foram registrados dois erros no CT-CNT-06, possivelmente relacionados à ocorrência da Issue #11. A associação ainda necessita de confirmação.
+
+- **Navegação:** os links das redes sociais e o retorno à página inicial foram verificados manualmente.
+
+- **Tela de login:** apresentou campo de senha mascarado, validação dos campos, mensagens para dados inválidos e opção de recuperação de senha.
+
+- **Acessibilidade:** foram identificados problemas relacionados à ausência de texto alternativo em imagem e à ausência de nomes acessíveis em links, registrados nas Issues #1 e #2.
+
+- **Estrutura HTML:** foram identificados atributos de identificação duplicados, registrados na Issue #3.
+
+- **Responsividade:** os testes automatizados nas larguras de 360, 768 e 1280 pixels apresentaram resultados satisfatórios. As verificações manuais específicas em tablet e rotação do celular não foram executadas.
+
+- **Desempenho:** o tempo de carregamento atendeu ao critério estabelecido no teste automatizado.
+
+- **Segurança:** foi confirmado o redirecionamento do protocolo HTTP para HTTPS.
+
+---
 
 ## Conclusão
 
-Na execução automatizada em Chrome, 25 de 31 execuções foram aprovadas, 3 foram reprovadas e 3 foram ignoradas por dependerem de credenciais ou de uma condição do site.
+A execução dos testes automatizados e manuais permitiu avaliar diferentes aspectos da qualidade do site oficial do XIV SIPE FADERGS 2026, incluindo navegação, acessibilidade, consistência das informações, downloads, login, responsividade, desempenho e estrutura HTML.
 
-As três reprovações automatizadas são defeitos reais de acessibilidade e de marcação HTML, todos corrigíveis sem alterar a regra de negócio.
+Na execução automatizada utilizando Google Chrome, foram realizadas 31 execuções, das quais 25 foram aprovadas, três foram reprovadas e três foram ignoradas. A repetição da suíte em outro computador apresentou os mesmos resultados.
 
-Nos testes manuais, o teste de login foi aprovado, mas o teste de consistência foi reprovado. O defeito mais grave é que os modelos de Resumo Simples e Resumo Expandido não abrem, o que impede a elaboração do trabalho e a submissão conforme o edital. O edital também tem inconsistências de categorias, contradição entre as seções 7 e 8 e problemas de redação e de datas.
+As três reprovações automatizadas estão relacionadas a problemas de acessibilidade e estrutura HTML, demonstrando a existência de pontos que podem ser corrigidos para melhorar a utilização do site.
 
-Navegação, consistência de edição, validação do login, responsividade, HTTPS e tempo de carregamento atenderam ao esperado. Restam alguns testes manuais e a repetição da suíte em Firefox e Edge. Os casos de submissão ficaram bloqueados, por se tratar de um sistema real e com prazo encerrado.
+Os testes manuais complementaram os resultados da automação, permitindo identificar inconsistências nas informações do edital, problemas de redação, ambiguidades e divergências na abertura dos modelos de resumo.
+
+Em relação aos downloads, todos os documentos foram baixados e abertos corretamente no ambiente que utilizava Google Chrome. Entretanto, no ambiente que utilizava Opera GX, os modelos de Resumo Simples e Resumo Expandido apresentaram problemas de abertura.
+
+Essa ocorrência foi registrada na Issue #11 como uma possível incompatibilidade, cuja causa técnica ainda não foi confirmada. Os resultados individuais foram preservados para representar corretamente as condições observadas durante os testes.
+
+Ao todo, foram registradas 11 ocorrências no GitHub, sendo cinco classificadas com severidade média e seis com severidade baixa.
+
+De maneira geral, as principais funcionalidades avaliadas apresentaram resultados satisfatórios, embora existam pontos que necessitam de correção para melhorar a acessibilidade, a clareza das informações e a experiência dos usuários.
+
+Os testes específicos de responsividade em tablet e rotação do celular, as verificações com Lighthouse e o validador W3C, além das execuções em Firefox e Edge, permaneceram não executados. Os casos relacionados à submissão de trabalhos ficaram bloqueados devido ao encerramento do prazo do evento.
+
+A combinação entre testes automatizados e manuais demonstrou a importância da utilização de diferentes estratégias de teste, permitindo identificar problemas que poderiam passar despercebidos caso fosse utilizada apenas uma forma de avaliação.
