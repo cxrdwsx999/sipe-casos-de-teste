@@ -70,10 +70,10 @@ Os três testes ignorados dependem de credenciais, variáveis de ambiente ou de 
 |:---|:---|:---:|
 | CT-NAV-07 | Retorno à página inicial pelo logotipo ou título do evento. | Aprovado |
 | CT-NAV-08 | Verificação dos links das redes sociais. | Aprovado |
-| CT-DWN-04 | Download e abertura do edital e de todos os modelos utilizando Google Chrome. | Aprovado |
-| CT-DWN-05 | Verificação da correspondência dos documentos à edição de 2026. | Aprovado |
+| CT-DWN-04 | Identificação da edição XIV SIPE 2026 nos três modelos. | Aprovado |
+| CT-DWN-05 | Conferência de que os três botões da página inicial entregam os mesmos arquivos do menu Modelos. | Em análise |
 
-As 14 evidências estão disponíveis na pasta [Evidências — Gabriel](docs/07-evidencias/gabriel/).
+As 14 evidências estão disponíveis na pasta [Evidências — Gabriel](docs/07-evidencias/gabriel/). Os arquivos 12 a 14, rotulados como CT-DWN-05 no relatório, documentam a edição dos três modelos e sustentam o CT-DWN-04. Os arquivos 7 a 10 registram a abertura dos documentos no ambiente com Chrome. A equivalência entre os botões da página inicial e o menu segue pendente de comprovação.
 
 ### Breno Paiva Pinter
 
@@ -81,22 +81,21 @@ As 14 evidências estão disponíveis na pasta [Evidências — Gabriel](docs/07
 |:---|:---|:---:|
 | CT-CNT-03 | Consistência entre as exigências do edital e dos modelos. | Reprovado |
 | CT-CNT-05 | Verificação de escrita, clareza e consistência textual. | Reprovado |
-| CT-CNT-06 | Verificação dos links presentes nos documentos. | Reprovado |
-| CT-CNT-07 | Verificação das datas presentes no cronograma do edital. | Verificado com ressalva |
-| CT-DWN-04 | Download e abertura dos modelos utilizando Opera GX. | Reprovado |
+| CT-CNT-06 | Comparação das regras de palavras-chave do edital e do modelo de Resumo Simples. O relatório descreve uma verificação de links. | Em análise |
+| CT-CNT-07 | Conferência manual do cronograma do edital. Falta confirmar a fonte oficial da prorrogação e concluir a comparação das datas. | Verificado com ressalva |
 | Testes manuais de login | Verificação dos campos, mensagens, botões e recuperação de senha. | Aprovado |
 
 Os resultados detalhados estão disponíveis no [Relatório de execução](docs/04-relatorio-execucao.md).
 
-### Observação sobre a compatibilidade dos navegadores
+### Abertura dos modelos de resumo
 
 Durante os testes manuais, foram identificados resultados diferentes na abertura dos modelos de Resumo Simples e Resumo Expandido.
 
 No ambiente utilizado por Gabriel, com Google Chrome, todos os documentos foram baixados e abertos corretamente.
 
-No ambiente utilizado por Breno, com Opera GX, os modelos foram baixados, mas apresentaram problemas de abertura.
+Breno baixou os dois modelos de resumo pelo Opera GX. O Windows ofereceu apenas o Bloco de Notas e o Opera como opções de abertura, e a tentativa exibiu caracteres incompreensíveis.
 
-A ocorrência foi registrada na Issue #11 como uma possível incompatibilidade relacionada ao navegador utilizado. A causa técnica ainda não foi confirmada.
+A ocorrência segue aberta. Falta evidência do ambiente de Breno, e a causa técnica permanece indeterminada. A incompatibilidade com o Opera GX segue sem confirmação. [Issue #11](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/11)
 
 ---
 
@@ -116,7 +115,7 @@ Durante a execução dos testes automatizados e manuais, foram registradas 11 oc
 | [#8](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/8) | Frase sobre o número de autores na apresentação repetida nas seções 8 e 11. | CT-CNT-05 | Baixa |
 | [#9](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/9) | Seção 5 não esclarece se o orientador está incluído no limite de seis autores. | CT-CNT-05 | Baixa |
 | [#10](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/10) | Mesma data (09/11) para o encerramento das submissões e o início da avaliação. | CT-CNT-05, CT-CNT-07 | Baixa |
-| [#11](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/11) | Possível incompatibilidade na abertura dos modelos de resumo baixados pelo Opera GX. | CT-DWN-04, CT-CNT-03 | Média |
+| [#11](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/11) | Problema relatado na abertura dos modelos de resumo no ambiente de Breno. Causa em investigação. | Ocorrência de abertura que limitou a comparação no CT-CNT-03 | Média |
 
 ### Resumo por severidade
 
@@ -133,7 +132,7 @@ Os registros dos defeitos estão organizados nas respectivas Issues do GitHub:
 
 - **Issues #1 a #3:** defeitos identificados durante os testes automatizados.
 - **Issues #4 a #10:** inconsistências identificadas durante a análise do edital.
-- **Issue #11:** problema observado na abertura dos modelos utilizando Opera GX.
+- **Issue #11** — relato de dificuldade na abertura dos modelos no ambiente de Breno.
 
 As evidências dos testes manuais também estão organizadas no diretório `docs/07-evidencias/`.
 
@@ -145,13 +144,14 @@ Nem todos os casos planejados puderam ser executados durante o desenvolvimento d
 
 | Grupo | Casos de teste | Situação |
 |:---|:---|:---|
-| Login | CT-LOG-02 e CT-LOG-03 | Não executados por dependerem de credenciais e variáveis de ambiente. |
+| Login | CT-LOG-02 e CT-LOG-03 | Ignorados na automação por falta da configuração necessária. A verificação manual de dados inválidos foi registrada separadamente. |
 | Responsividade | CT-RSP-03 e CT-RSP-04 | Testes específicos de tablet e rotação do celular não executados. |
 | Compatibilidade | CT-CMP-01, CT-CMP-02 e CT-CMP-03 | A suíte automatizada foi executada no Chrome. Firefox e Edge não foram testados. |
 | Qualidade | CT-ACE-03 e CT-HTM-02 | Verificações com Lighthouse e validador W3C não executadas. |
-| Submissão | CT-SUB-01 a CT-SUB-32 | Bloqueados devido ao encerramento do prazo de submissão do SIPE. |
+| Submissão | CT-SUB-01 a CT-SUB-08 e CT-SUB-14 a CT-SUB-32 | Bloqueados por dependerem do prazo, de acesso ao sistema real ou das condições de uma submissão real. |
+| Submissão | CT-SUB-09 a CT-SUB-13 | Fora do escopo da modalidade escolhida pelo grupo. |
 
-Os casos não executados não foram contabilizados como aprovados.
+Os casos atribuídos a Arthur seguem como `Não executado`.
 
 ---
 
@@ -216,7 +216,7 @@ A execução dos testes automatizados e manuais permitiu avaliar diferentes aspe
 
 Das 31 execuções automatizadas, 25 foram aprovadas, três foram reprovadas e três foram ignoradas.
 
-Os testes manuais complementaram a automação, permitindo identificar inconsistências no edital e uma possível incompatibilidade na abertura dos modelos de resumo utilizando Opera GX.
+Os testes manuais identificaram inconsistências no edital e registraram resultados diferentes na abertura dos modelos de resumo nos ambientes de Gabriel e Breno.
 
 Ao todo, foram registradas 11 ocorrências, classificadas de acordo com sua severidade e relacionadas aos respectivos casos de teste.
 
