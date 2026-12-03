@@ -1,12 +1,19 @@
-# 03 — Casos de Teste 
+# 03 — Casos de Teste
 
 Modalidade escolhida pelo grupo: **Resumo simples** (350 a 500 palavras, até 5 palavras-chave, .docx, apresentação oral de 5 minutos).
 Os casos do Resumo expandido (CT-SUB-09 a 13) ficam como `Fora do escopo`.
 
 **Status possíveis** — `Não executado` · `Aprovado` · `Reprovado` · `Ignorado` · `Em análise` · `Verificado com ressalva` · `Bloqueado` · `Fora do escopo`.
+
 A prioridade é alta (A), média (M) ou baixa (B). Os resultados constam no [relatório de execução](04-relatorio-execucao.md).
 
-No Chrome, a automação registrou **25 execuções aprovadas, 3 reprovadas e 3 ignoradas**, totalizando **31 execuções** para 29 casos. O CT-RSP-01 foi aprovado em 360, 768 e 1280 px. O CT-CNT-07 foi ignorado na automação e tem uma verificação manual com ressalva.
+No Chrome, a automação registrou **25 execuções aprovadas, 3 reprovadas e 3 ignoradas**, totalizando **31 execuções** para 29 casos.
+
+O CT-RSP-01 foi aprovado em 360, 768 e 1280 px.
+
+O CT-CNT-07 foi ignorado na automação e posteriormente classificado como Reprovado na avaliação manual.
+
+---
 
 ## Cenários de Teste
 
@@ -58,7 +65,7 @@ Foram definidos **11 cenários de teste**, abrangendo **80 casos de teste docume
 
 ---
 
-## Navegação (RF01);
+## Navegação (RF01)
 
 | ID | Req. | Objetivo | Passos | Resultado esperado | Prio. | Status |
 |---|---|---|---|---|---|---|
@@ -72,7 +79,9 @@ Foram definidos **11 cenários de teste**, abrangendo **80 casos de teste docume
 | CT-NAV-08 | RF01 | Links de redes sociais | Clicar nos ícones do topo | Abrem os perfis corretos (nova aba) | B | Aprovado |
 | CT-NAV-09 | RF01 | Página inexistente | Acessar `/fadergs/sipe/xyz.php` | Mensagem de erro amigável (404), sem exibir erro técnico do servidor | M | Aprovado |
 
-## Downloads (RF02);
+---
+
+## Downloads (RF02)
 
 | ID | Req. | Objetivo | Passos | Resultado esperado | Prio. | Status |
 |---|---|---|---|---|---|---|
@@ -80,9 +89,11 @@ Foram definidos **11 cenários de teste**, abrangendo **80 casos de teste docume
 | CT-DWN-02 | RF02 | Baixar modelo de Resumo Expandido | Menu Modelos > Resumo Expandido | Baixa .docx que abre no Word | A | Aprovado |
 | CT-DWN-03 | RF02 | Baixar modelo de Pôster | Menu Modelos > Pôster | Baixa .pptx que abre no PowerPoint | A | Aprovado |
 | CT-DWN-04 | RF02 | Conteúdo dos modelos é de 2026 | Abrir os 3 arquivos | Mostram XIV SIPE / 2026, sem referência a edição anterior | M | Aprovado |
-| CT-DWN-05 | RF02 | Botões "Baixar o modelo" da página inicial | Clicar nos 3 botões da seção Modelos | Mesmo arquivo do menu | B | Em análise |
+| CT-DWN-05 | RF02 | Botões "Baixar o modelo" da página inicial | Clicar nos 3 botões da seção Modelos | Mesmo arquivo do menu | B | Aprovado |
 
-## Consistência de conteúdo (RNF04);
+---
+
+## Consistência de conteúdo (RNF04)
 
 | ID | Req. | Objetivo | Passos | Resultado esperado | Prio. | Status |
 |---|---|---|---|---|---|---|
@@ -91,11 +102,13 @@ Foram definidos **11 cenários de teste**, abrangendo **80 casos de teste docume
 | CT-CNT-03 | RNF04 | Categorias: edital §3 × edital §4.1 × modelo de resumo simples | Comparar os três textos | Mesmos nomes de categoria nos três | M | Reprovado ([#4](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/4)) |
 | CT-CNT-04 | RNF04 | Edital acessível | Abrir `edital.php` | Texto do edital ou PDF visível e baixável | A | Aprovado |
 | CT-CNT-05 | RNF04 | Ortografia e links quebrados | Revisar todas as páginas | Sem erros de texto nem links quebrados | B | Reprovado ([#5](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/5), [#6](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/6), [#7](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/7), [#8](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/8), [#9](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/9), [#10](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/10)) |
-| CT-CNT-06 | RNF04 | Palavras-chave: edital × modelo | Comparar edital §4.1 ("até cinco") e modelo ("de três a cinco") | Mesma regra nos dois | M | Em análise |
-| CT-CNT-07 | RNF04 | Prazo de encerramento: edital × site × comunicado | Comparar §13 do edital (09/11), site, e-mail ou comunicado de prorrogação (15/11) | Mesma data em todos; edital atualizado | A | Verificado com ressalva |
+| CT-CNT-06 | RNF04 | Palavras-chave: edital × modelo | Comparar edital §4.1 ("até cinco") e modelo ("de três a cinco") | Mesma regra nos dois | M | Reprovado |
+| CT-CNT-07 | RNF04 | Prazo de encerramento: edital × site × comunicado | Comparar §13 do edital (09/11), site, e-mail ou comunicado de prorrogação (15/11) | Mesma data em todos; edital atualizado | A | Reprovado ([#10](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/10)) |
 | CT-CNT-08 | RNF04 | PDF "Saiba mais" da home abre | Rolar a home até "SAIBA MAIS" e abrir o PDF incorporado | PDF carrega e é legível | M | Aprovado |
 
-## Login (RF03);
+---
+
+## Login (RF03)
 
 | ID | Req. | Objetivo | Passos | Dados | Resultado esperado | Prio. | Status |
 |---|---|---|---|---|---|---|---|
@@ -110,10 +123,12 @@ Foram definidos **11 cenários de teste**, abrangendo **80 casos de teste docume
 | CT-LOG-09 | RF03 | Sair da conta (exploratório) | Clicar em sair, depois no botão voltar do navegador | — | Sessão encerrada; área logada não reabre | M | Não executado |
 | CT-LOG-10 | RF03 | Páginas internas sem login | Acessar URL interna sem estar logado | — | Redireciona para o login | M | Não executado |
 
-## Submissão (RF04 a RF10);
+---
 
-> Casos que enviam arquivo ao sistema só devem ser executados com o **trabalho real** do grupo ou em
-> ambiente de teste autorizado. Caso contrário, marcar como `Bloqueado`.
+## Submissão (RF04 a RF12 e RF14)
+
+> Casos que enviam arquivo ao sistema só devem ser executados com o **trabalho real** do grupo ou em ambiente de teste autorizado. Caso contrário, marcar como `Bloqueado`.
+>
 > A classe `GeradorDocxLimites` (`mvn test-compile exec:java`) gera os arquivos de valor limite em `tools/saida/`.
 
 | ID | Req. | Técnica | Objetivo | Dados | Resultado esperado | Prio. | Status |
@@ -135,7 +150,7 @@ Foram definidos **11 cenários de teste**, abrangendo **80 casos de teste docume
 | CT-SUB-15 | RF06/07 | Partição | Arquivo que não é .docx | .pdf, .txt, .jpg | Rejeitado com mensagem clara | A | Bloqueado |
 | CT-SUB-16 | RF06/07 | Exploratório | Arquivo vazio e arquivo muito grande | 0 KB; > 20 MB | Rejeitado com mensagem clara | M | Bloqueado |
 | CT-SUB-17 | RF04/05 | Tab. decisão | Enviar sem categoria ou sem modalidade | campos vazios | Validação de campo obrigatório | A | Bloqueado |
-| CT-SUB-18 | RF09 | Tab. decisão | Submissão após o encerramento (15/11/2026, prorrogado) | executar somente após o prazo | Envio bloqueado com aviso de prazo encerrado | A | Bloqueado |
+| CT-SUB-18 | RF09 | Tab. decisão | Submissão após o encerramento do prazo | Executar somente após o prazo | Envio bloqueado com aviso de prazo encerrado | A | Bloqueado |
 | CT-SUB-19 | RF09 | Tab. decisão | Submissão antes de 16/10/2026 | (não executável hoje) | Envio bloqueado | B | Bloqueado |
 | CT-SUB-20 | RF10 | Partição | Enviar dois trabalhos pelo mesmo autor | 2 trabalhos reais | Ambos registrados | M | Bloqueado |
 | CT-SUB-21 | RF11 | Exploratório | E-mail de confirmação | submissão real | Recebe confirmação no e-mail informado | M | Bloqueado |
@@ -151,7 +166,9 @@ Foram definidos **11 cenários de teste**, abrangendo **80 casos de teste docume
 | CT-SUB-31 | RF06 | Exploratório | Resumo sem as seções do modelo (Introdução, Metodologia, Resultados e Discussão, Considerações finais) | .docx de 350 palavras sem seções | Sistema aceita (validação é humana) ou alerta; registrar | B | Bloqueado |
 | CT-SUB-32 | RF06 | Exploratório | Modelo enviado com as instruções em vermelho/negrito não removidas | modelo sem editar | Sistema aceita (validação é humana) ou alerta; registrar | B | Bloqueado |
 
-## Responsividade, compatibilidade e outros (RNF01 a RNF05);
+---
+
+## Responsividade, compatibilidade e outros (RNF01 a RNF05)
 
 | ID | Req. | Objetivo | Passos | Resultado esperado | Prio. | Status |
 |---|---|---|---|---|---|---|
@@ -169,26 +186,28 @@ Foram definidos **11 cenários de teste**, abrangendo **80 casos de teste docume
 | CT-ACE-03 | RNF05 | Contraste de cores | Rodar Lighthouse (Accessibility) | Sem falhas de contraste graves | B | Aprovado |
 | CT-ACE-04 | RNF05 | Links só com ícone têm nome acessível | Inspecionar ícones de redes sociais e botão "voltar ao topo" | Cada link tem texto, aria-label ou title | M | Reprovado ([#2](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/2)) |
 | CT-HTM-01 | RNF05 | IDs únicos no HTML | Consultar ids repetidos no console ou rodar o teste automatizado | Nenhum id repetido (a análise do HTML apontou `navbarDropdown` e `sobre`) | B | Reprovado ([#3](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/3)) |
-| CT-HTM-02 | RNF05 | HTML válido | Validar a home em validator.w3.org | Sem erros de marcação (a análise apontou `<a>` sem fechamento ao lado dos botões de modelo) | B | Reprovado |
+| CT-HTM-02 | RNF05 | HTML válido | Validar a home em validator.w3.org | Sem erros de marcação | B | Reprovado |
 | CT-SEG-01 | — | Uso de HTTPS | Verificar o cadeado e tentar `http://` | Conexão segura; http redireciona para https | M | Aprovado |
+
+---
 
 ## Observações sobre a execução
 
 - **CT-NAV-07 e CT-NAV-08.** As aprovações manuais de Gabriel no Chrome têm registro nos arquivos 1 a 6 das [evidências](07-evidencias/gabriel/).
 
-- **CT-DWN-01 a CT-DWN-04.** A automação aprovou os downloads e os formatos dos três modelos. Gabriel baixou e abriu os documentos normalmente pelo Chrome. Os arquivos 12 a 14 das [evidências](07-evidencias/gabriel/), identificados no relatório como CT-DWN-05, mostram os três modelos da edição XIV SIPE 2026 e sustentam a aprovação do CT-DWN-04 conforme seu objetivo original.
+- **CT-DWN-01 a CT-DWN-04.** A automação aprovou os downloads e os formatos dos três modelos. Gabriel baixou e abriu os documentos normalmente pelo Chrome. Os arquivos 12 a 14 das [evidências](07-evidencias/gabriel/), identificados originalmente como CT-DWN-05, mostram os três modelos da edição XIV SIPE 2026 e sustentam a aprovação do CT-DWN-04 conforme seu objetivo original.
 
-- **CT-DWN-05.** Os arquivos 7 a 10 das [evidências](07-evidencias/gabriel/), associados ao CT-DWN-04 no relatório, registram abertura dos documentos. Falta comprovar que cada um dos três botões da página inicial entrega o mesmo arquivo que o item correspondente do menu.
+- **CT-DWN-05.** A verificação manual complementar realizada em 03/12/2026 identificou os três modelos disponíveis na página inicial e no menu Modelos, com registro dos downloads concluídos. O caso foi classificado como Aprovado pela equipe, utilizando os arquivos 15 e 16 das [evidências](07-evidencias/gabriel/). Não foi realizada comparação adicional de URLs ou hashes dos arquivos.
 
-- **Abertura dos modelos no ambiente do Breno.** Breno baixou os modelos de Resumo Simples e Resumo Expandido pelo Opera GX. O Windows ofereceu apenas o Bloco de Notas e o Opera como opções de abertura, e a tentativa exibiu caracteres incompreensíveis. O relato carece de evidência do ambiente do Breno e a causa técnica permanece indeterminada. A [Issue #11](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/11) segue aberta, sem confirmação de incompatibilidade com o Opera GX.
+- **Abertura dos modelos no ambiente do Breno.** Breno baixou os modelos de Resumo Simples e Resumo Expandido pelo Opera GX. O Windows ofereceu apenas o Bloco de Notas e o Opera como opções de abertura, e a tentativa exibiu caracteres incompreensíveis. A causa técnica permanece indeterminada. A [Issue #11](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/11) permanece aberta como registro da ocorrência, sem confirmação de incompatibilidade com o Opera GX. Não foram realizadas investigações complementares.
 
-- **CT-CNT-03 e CT-CNT-05.** A divergência entre as categorias das seções 3 e 4.1 do edital já contraria o resultado esperado do CT-CNT-03. A abertura dos modelos limitou a comparação de Breno. No CT-CNT-05, os problemas de redação e clareza do edital sustentam a reprovação, e a revisão completa das páginas e dos links segue sem confirmação.
+- **CT-CNT-03 e CT-CNT-05.** A divergência entre as categorias das seções 3 e 4.1 do edital já contraria o resultado esperado do CT-CNT-03. A abertura dos modelos limitou a comparação de Breno. No CT-CNT-05, os problemas de redação e clareza do edital sustentam a reprovação, embora a revisão completa das páginas e dos links não tenha sido confirmada.
 
-- **CT-CNT-06.** O caso original compara as regras de palavras-chave do edital e do modelo de Resumo Simples. O relatório descreve erros na verificação de links. O resultado da comparação planejada e a relação com a Issue #11 seguem em análise.
+- **CT-CNT-06.** O edital estabelece até cinco palavras-chave, enquanto o modelo de Resumo Simples estabelece de três a cinco palavras-chave. A diferença quanto à quantidade mínima exigida caracteriza uma inconsistência documental. O caso foi classificado como Reprovado com base nas informações anteriormente identificadas, sem nova execução e sem abertura de uma Issue específica.
 
-- **CT-CNT-07.** A automação ignorou o caso porque não identificou as datas. A conferência manual encontrou 09/11 como data de encerramento das submissões e de início da avaliação, sem horários especificados. Falta confirmar o comunicado oficial de prorrogação para 15/11 e concluir a comparação entre as fontes. [#10](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/10)
+- **CT-CNT-07.** A automação ignorou o caso porque não identificou as datas. A conferência manual encontrou 09/11 como data de encerramento das submissões e de início da avaliação, sem horários especificados. Considerando a falta de clareza do cronograma e a ausência de confirmação documental da prorrogação para 15/11, a equipe classificou o caso como Reprovado na avaliação manual. Essa classificação não significa que a prorrogação não tenha ocorrido. A inconsistência do cronograma está registrada na [Issue #10](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/10).
 
-- **Login.** A automação ignorou o CT-LOG-02 por falta de credenciais configuradas e o CT-LOG-03 por falta de `SIPE_TENTAR_LOGIN_INVALIDO`. O teste manual registrou mensagem para dados inválidos, com dados de entrada insuficientes para confirmar os cenários específicos de senha incorreta (CT-LOG-03) e usuário inexistente (CT-LOG-04). A opção “Esqueci minha senha...” foi localizada no CT-LOG-08.
+- **Login.** A automação ignorou o CT-LOG-02 por falta de credenciais configuradas e o CT-LOG-03 por falta de `SIPE_TENTAR_LOGIN_INVALIDO`. O teste manual registrou mensagem para dados inválidos, com dados de entrada insuficientes para confirmar os cenários específicos de senha incorreta (CT-LOG-03) e usuário inexistente (CT-LOG-04). A opção "Esqueci minha senha..." foi localizada no CT-LOG-08.
 
 - **Rodada manual de Arthur Marques Sartori.** CT-RSP-03, CT-RSP-04 e CT-ACE-03 foram aprovados. A sequência CT-NAV-01 a CT-NAV-08 foi aprovada no Firefox (CT-CMP-02), Edge (CT-CMP-03) e Opera GX (CT-CMP-04). O Opera GX amplia a cobertura descrita no RNF02. As [capturas de Arthur](07-evidencias/Arthur%20S/) estão no repositório. O arquivo do Edge, `CT-CMP-02 Edge.png`, corresponde ao CT-CMP-03.
 
@@ -197,3 +216,69 @@ Foram definidos **11 cenários de teste**, abrangendo **80 casos de teste docume
 - **CT-CMP-01.** A equipe confirmou a execução manual e a aprovação de CT-NAV-01 a CT-NAV-08 no Chrome. A [captura do Chrome](07-evidencias/Arthur%20S/CT-CMP-01%20Chrome.png) documenta o carregamento da página inicial.
 
 - **Submissão.** Os casos aplicáveis dependem do prazo, de acesso à plataforma real ou das condições de uma submissão real. O prazo encerrou e o relatório registra que não foram criadas submissões de teste. CT-SUB-18 requer acesso ao fluxo após o encerramento, CT-SUB-19 depende do período anterior à abertura e CT-SUB-28 depende de aprovação. CT-SUB-09 a CT-SUB-13 permanecem fora do escopo.
+
+---
+
+## Consolidação dos resultados
+
+### Distribuição final dos casos de teste por status
+
+| Status | Quantidade |
+|---|---:|
+| Aprovado | 34 |
+| Reprovado | 9 |
+| Ignorado | 2 |
+| Não executado | 3 |
+| Bloqueado | 27 |
+| Fora do escopo | 5 |
+| Em análise | 0 |
+| Verificado com ressalva | 0 |
+| **Total** | **80** |
+
+A distribuição considera o resultado consolidado de cada caso de teste, incluindo as verificações manuais e automatizadas.
+
+O CT-CNT-07 possui resultado consolidado Reprovado, embora tenha sido ignorado durante a execução automatizada.
+
+### Resultados da execução automatizada
+
+| Status | Quantidade de execuções |
+|---|---:|
+| Aprovado | 25 |
+| Reprovado | 3 |
+| Ignorado | 3 |
+| **Total** | **31** |
+
+As 31 execuções correspondem a 29 casos de teste automatizados, considerando que o CT-RSP-01 foi executado em três resoluções diferentes.
+
+Os resultados automatizados permanecem inalterados após a consolidação dos resultados manuais.
+
+### Indicadores gerais
+
+| Indicador | Quantidade |
+|---|---:|
+| Cenários de teste | 11 |
+| Casos de teste documentados | 80 |
+| Casos dentro do escopo | 75 |
+| Casos fora do escopo | 5 |
+| Casos automatizados | 29 |
+| Execuções automatizadas por rodada | 31 |
+| Navegadores utilizados | 4 |
+| Issues registradas no GitHub | 11 |
+
+---
+
+## Encerramento
+
+Os casos de teste foram consolidados considerando os resultados obtidos durante as execuções automatizadas e manuais, as evidências disponíveis e as limitações encontradas durante o desenvolvimento do trabalho.
+
+Os casos CT-DWN-05, CT-CNT-06 e CT-CNT-07 tiveram seus resultados consolidados, não permanecendo casos classificados como Em análise ou Verificado com ressalva na tabela de casos de teste.
+
+Os casos bloqueados, ignorados, não executados e fora do escopo foram mantidos com suas respectivas classificações, preservando a transparência dos resultados.
+
+As ocorrências identificadas estão documentadas no relatório de execução e nas Issues existentes no GitHub.
+
+Não foram criadas novas Issues durante a consolidação final.
+
+A Issue #11 permanece aberta como registro da ocorrência relatada, sem investigação complementar.
+
+Para consultar os resultados detalhados, as evidências e as limitações da execução, acessar o [Relatório de execução](04-relatorio-execucao.md).
