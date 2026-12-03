@@ -177,6 +177,22 @@ Os testes manuais de login apresentaram resultados satisfatórios nas funcionali
 
 ---
 
+### Testes manuais — Arthur Marques Sartori
+
+| Caso | Resultado obtido | Status |
+|:---|:---|:---:|
+| CT-RSP-03 | Layout organizado em tablet emulado a 768 px. | Aprovado |
+| CT-RSP-04 | O conteúdo se adaptou à rotação do celular. | Aprovado |
+| CT-CMP-02 | Sequência CT-NAV-01 a CT-NAV-08 aprovada no Firefox. | Aprovado |
+| CT-CMP-03 | Sequência CT-NAV-01 a CT-NAV-08 aprovada no Edge. | Aprovado |
+| CT-CMP-04 | Sequência CT-NAV-01 a CT-NAV-08 aprovada no Opera GX. | Aprovado |
+| CT-ACE-03 | Verificação de contraste com Lighthouse aprovada. | Aprovado |
+| CT-HTM-02 | O Nu HTML Checker apontou erros de marcação na página inicial, incluindo uso de `aria-labelledby` em um `div` (linha 85) e duplicação do ID `navbarDropdown` (linha 97). | Reprovado |
+
+A captura informada para CT-HTM-02 é `CT-HTM-02-validador.png`, com inclusão no diretório de evidências ainda pendente. A [Issue #3](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/3) já documenta o ID duplicado. CT-CMP-04 identifica a verificação manual adicional no Opera GX.
+
+---
+
 ## Defeitos encontrados
 
 Durante a execução dos testes automatizados e manuais, foram registradas 11 ocorrências no GitHub.
@@ -235,14 +251,9 @@ Alguns casos de teste previstos no planejamento não foram executados ou ficaram
 |---|---|---|---|
 | Login | CT-LOG-02 | Ignorado na automação | Depende de credenciais válidas e configuração das variáveis de ambiente. |
 | Login | CT-LOG-03 | Ignorado na automação | A variável necessária para a execução não foi definida. A verificação manual de dados inválidos foi realizada separadamente. |
-| Responsividade | CT-RSP-03 e CT-RSP-04 | Não executados | Verificações específicas em tablet e rotação do celular. |
-| Compatibilidade | CT-CMP-01, CT-CMP-02 e CT-CMP-03 | Não executados | A suíte no Chrome cobre casos de navegação individuais. As verificações dedicadas de compatibilidade seguem pendentes. |
-| Qualidade | CT-ACE-03 | Não executado | Verificação de acessibilidade utilizando Lighthouse. |
-| Qualidade | CT-HTM-02 | Não executado | Verificação utilizando o validador HTML do W3C. |
+| Compatibilidade | CT-CMP-01 | Sem confirmação manual | A suíte automatizada no Chrome cobre casos de navegação individuais. |
 | Submissão | CT-SUB-01 a CT-SUB-08 e CT-SUB-14 a CT-SUB-32 | Bloqueados | Dependem do prazo, de acesso ao sistema real ou das condições de uma submissão real. O prazo encerrou e não foram criadas submissões de teste. |
 | Submissão | CT-SUB-09 a CT-SUB-13 | Fora do escopo | Casos de submissão de Resumo Expandido. |
-
-Os testes atribuídos a Arthur seguem como `Não executado`.
 
 ---
 
@@ -294,8 +305,6 @@ Ao todo, foram registradas 11 ocorrências no GitHub, sendo cinco classificadas 
 
 De maneira geral, as principais funcionalidades avaliadas apresentaram resultados satisfatórios, embora existam pontos que necessitam de correção para melhorar a acessibilidade, a clareza das informações e a experiência dos usuários.
 
-Os testes específicos de responsividade em tablet e rotação do celular, as verificações com Lighthouse e o validador W3C, além das execuções em Firefox e Edge, permaneceram não executados. Os casos de submissão aplicáveis ficaram bloqueados. CT-SUB-09 a CT-SUB-13 permanecem fora do escopo.
+Na rodada manual de Arthur, foram aprovadas as verificações de tablet, rotação do celular, contraste e navegação em Firefox, Edge e Opera GX. A validação do HTML da página inicial foi reprovada. Os casos de submissão aplicáveis ficaram bloqueados. CT-SUB-09 a CT-SUB-13 permanecem fora do escopo.
 
 A combinação entre testes automatizados e manuais demonstrou a importância da utilização de diferentes estratégias de teste, permitindo identificar problemas que poderiam passar despercebidos caso fosse utilizada apenas uma forma de avaliação.
-
-
