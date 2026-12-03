@@ -1,6 +1,6 @@
 # 01 — Requisitos
 
-Fontes: site (páginas Início, Edital, Local, Contatos) e Edital do XIV SIPE 2026 (PDF).
+Fontes: site (páginas Início, Edital, Local, Contatos) e Edital do XIV SIPE 2026 (PDF)
 
 ## Requisitos funcionais;
 
