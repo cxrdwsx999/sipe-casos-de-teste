@@ -295,3 +295,5 @@ De maneira geral, as principais funcionalidades avaliadas apresentaram resultado
 Os testes específicos de responsividade em tablet e rotação do celular, as verificações com Lighthouse e o validador W3C, além das execuções em Firefox e Edge, permaneceram não executados. Os casos relacionados à submissão de trabalhos ficaram bloqueados devido ao encerramento do prazo do evento.
 
 A combinação entre testes automatizados e manuais demonstrou a importância da utilização de diferentes estratégias de teste, permitindo identificar problemas que poderiam passar despercebidos caso fosse utilizada apenas uma forma de avaliação.
+
+
