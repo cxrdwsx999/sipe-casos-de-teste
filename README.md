@@ -1,4 +1,4 @@
-# Casos de Teste — Site do XIV SIPE FADERGS 2026
+ # Casos de Teste — Site do XIV SIPE FADERGS 2026
 
 Trabalho semestral da disciplina de Teste de Software.
 
