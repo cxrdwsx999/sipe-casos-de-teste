@@ -141,7 +141,7 @@ Observação: CT-DWN-01 e CT-DWN-02 (automatizados) aprovam esses mesmos arquivo
 | 8 | Repetição. A frase sobre apresentação por "um(a) ou até dois(duas) autores(as)" aparece quase igual nas seções 8 e 11. Dá para manter só na 8 e remeter a ela na 11. | CT-CNT-05 | Baixa | #8 |
 | 9 | Ambiguidade (seção 5). O edital limita o trabalho a "até seis autores(as)" e diz que o orientador "poderá integrar a lista", sem deixar claro se ele conta dentro desses seis. | CT-CNT-05 | Baixa | #9 |
 | 10 | Datas sobrepostas (cronograma). As submissões encerram em 09/11 e o período de avaliação começa em 09/11. Vale deixar claro que o prazo vai até o fim do dia 09/11. | CT-CNT-05, CT-CNT-07 | Baixa | #10 |
-| 11 | Os modelos de Resumo Simples e Resumo Expandido (.docx) baixam, mas não abrem em nenhum aplicativo, o que impede a submissão conforme o edital. | CT-DWN-04, CT-CNT-03 | Alta | a confirmar |
+| 11 | Os modelos de Resumo Simples e Resumo Expandido (.docx) baixam, mas não abrem pelo navegador Opera Gx, o que impede a submissão conforme o edital. | CT-DWN-04, CT-CNT-03 | Média | #11 |
 
 ## Casos ainda não executados (manuais)
 
