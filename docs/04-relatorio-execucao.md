@@ -1,4 +1,3 @@
-
 # 04 - Relatório de execução
 
 ## Informações gerais
