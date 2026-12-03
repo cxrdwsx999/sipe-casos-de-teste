@@ -1,3 +1,4 @@
+
 # Casos de Teste — Site do XIV SIPE FADERGS 2026
 
 Trabalho semestral da disciplina de Teste de Software.
@@ -12,7 +13,8 @@ Trabalho semestral da disciplina de Teste de Software.
 - Breno Paiva Pinter
 - Gabriel Cardoso Possamai
 
-**Professor(es):**
+**Professores:**
+
 - Adalto Selau Sparremberger
 - Andre Flavio Treib
 
@@ -28,20 +30,22 @@ O histórico de commits conta a história do projeto. Cada documento representa 
 
 | Etapa | Documento | O que contém |
 |:---:|:---|:---|
-| 1 | `docs/01-requisitos.md` | Requisitos extraídos do site, do edital e do modelo. |
-| 2 | `docs/02-plano-de-testes.md` | Escopo, estratégia, ambiente e critérios. |
-| 3 | `docs/03-casos-de-teste.md` | Tabela completa de casos de teste. |
-| 4 | `docs/04-relatorio-execucao.md` | Resultados da execução e resumo. |
-| 5 | `docs/06-automacao.md` + `src/test/` | Testes automatizados (Java, Maven, JUnit 5 e Selenium). |
-| 6 | Aba Issues | Um defeito por Issue, com evidências anexadas. |
-| — | `docs/05-guia-git.md` | Sequência de commits e branches utilizada. |
-| — | `docs/07-evidencias/` | Prints dos testes manuais. |
+| 1 | [01-requisitos.md](docs/01-requisitos.md) | Requisitos extraídos do site, do edital e dos modelos. |
+| 2 | [02-plano-de-testes.md](docs/02-plano-de-testes.md) | Escopo, estratégia, ambiente e critérios. |
+| 3 | [03-casos-de-teste.md](docs/03-casos-de-teste.md) | Tabela completa de casos de teste. |
+| 4 | [04-relatorio-execucao.md](docs/04-relatorio-execucao.md) | Resultados dos testes automatizados e manuais. |
+| 5 | [05-guia-git.md](docs/05-guia-git.md) | Sequência de commits e branches utilizadas. |
+| 6 | [06-automacao.md](docs/06-automacao.md) | Documentação dos testes automatizados. |
+| 7 | [07-evidencias](docs/07-evidencias/) | Evidências dos testes manuais. |
+| 8 | [Issues](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues) | Defeitos encontrados durante os testes. |
 
 ---
 
-## Resultados da execução (27/11/2026)
+## Resultados da execução automatizada
 
-Execução automatizada em Google Chrome 157.0.8103.79 (Windows), na visão de visitante (sem login).
+A primeira execução foi realizada em 27/11/2026, utilizando Google Chrome 157.0.8103.79, no Windows, na visão de visitante (sem login).
+
+Em 01/12/2026, a suíte foi executada novamente em outro computador, utilizando Google Chrome 158.0.8127.38, apresentando os mesmos resultados.
 
 ### Resumo dos resultados
 
@@ -52,52 +56,102 @@ Execução automatizada em Google Chrome 157.0.8103.79 (Windows), na visão de v
 | Ignorado | 3 |
 | **Total** | **31** |
 
-O CT-RSP-01 roda em três larguras de tela (360, 768 e 1280 px), por isso são 31 execuções para 29 casos de teste.
+O CT-RSP-01 é executado em três larguras de tela (360, 768 e 1280 px), totalizando 31 execuções para 29 casos de teste.
 
-Os 3 casos ignorados dependem de credenciais ou de uma condição do site.
+Os três testes ignorados dependem de credenciais, variáveis de ambiente ou de uma condição específica do site.
 
-Os testes manuais de navegação, downloads, consistência e login também foram executados. Para consultar os resultados detalhados, acesse `docs/04-relatorio-execucao.md`.
+---
+
+## Resultados dos testes manuais
+
+### Gabriel Cardoso Possamai
+
+| Caso de teste | Descrição | Status |
+|:---|:---|:---:|
+| CT-NAV-07 | Retorno à página inicial pelo logotipo ou título do evento. | Aprovado |
+| CT-NAV-08 | Verificação dos links das redes sociais. | Aprovado |
+| CT-DWN-04 | Download e abertura do edital e de todos os modelos utilizando Google Chrome. | Aprovado |
+| CT-DWN-05 | Verificação da correspondência dos documentos à edição de 2026. | Aprovado |
+
+As 14 evidências estão disponíveis na pasta [Evidências — Gabriel](docs/07-evidencias/gabriel/).
+
+### Breno Paiva Pinter
+
+| Caso de teste | Descrição | Status |
+|:---|:---|:---:|
+| CT-CNT-03 | Consistência entre as exigências do edital e dos modelos. | Reprovado |
+| CT-CNT-05 | Verificação de escrita, clareza e consistência textual. | Reprovado |
+| CT-CNT-06 | Verificação dos links presentes nos documentos. | Reprovado |
+| CT-CNT-07 | Verificação das datas presentes no cronograma do edital. | Verificado com ressalva |
+| CT-DWN-04 | Download e abertura dos modelos utilizando Opera GX. | Reprovado |
+| Testes manuais de login | Verificação dos campos, mensagens, botões e recuperação de senha. | Aprovado |
+
+Os resultados detalhados estão disponíveis no [Relatório de execução](docs/04-relatorio-execucao.md).
+
+### Observação sobre a compatibilidade dos navegadores
+
+Durante os testes manuais, foram identificados resultados diferentes na abertura dos modelos de Resumo Simples e Resumo Expandido.
+
+No ambiente utilizado por Gabriel, com Google Chrome, todos os documentos foram baixados e abertos corretamente.
+
+No ambiente utilizado por Breno, com Opera GX, os modelos foram baixados, mas apresentaram problemas de abertura.
+
+A ocorrência foi registrada na Issue #11 como uma possível incompatibilidade relacionada ao navegador utilizado. A causa técnica ainda não foi confirmada.
 
 ---
 
 ## Defeitos encontrados
 
-Durante a execução dos testes automatizados e manuais, foram identificados dez defeitos:
+Durante a execução dos testes automatizados e manuais, foram registradas 11 ocorrências nas Issues do GitHub.
 
 | Issue | Defeito | Caso de teste | Severidade |
 |:---:|:---|:---:|:---:|
-| [#1](../../issues/1) | O banner principal da página inicial não possui texto alternativo (`alt`). | CT-ACE-02 | Média |
-| [#2](../../issues/2) | Links de redes sociais e botão "voltar ao topo" não possuem nome acessível. | CT-ACE-04 | Média |
-| [#3](../../issues/3) | IDs repetidos no HTML (`navbarDropdown` 2x e `sobre` 3x). | CT-HTM-01 | Baixa |
-| [#4](../../issues/4) | Categorias com nomes diferentes entre as seções 3 e 4.1 do edital. | CT-CNT-03 | Média |
-| [#5](../../issues/5) | Contradição entre as seções 7 e 8 do edital sobre quais trabalhos são apresentados oralmente. | CT-CNT-05 | Média |
-| [#6](../../issues/6) | Cronograma atribui o envio das apresentações aos trabalhos, e não aos autores. | CT-CNT-05 | Baixa |
-| [#7](../../issues/7) | Flexão de gênero inconsistente no edital ("Os autores(as)"). | CT-CNT-05 | Baixa |
-| [#8](../../issues/8) | Frase sobre número de autores na apresentação repetida nas seções 8 e 11. | CT-CNT-05 | Baixa |
-| [#9](../../issues/9) | Seção 5 não deixa claro se o orientador conta no limite de seis autores. | CT-CNT-05 | Baixa |
-| [#10](../../issues/10) | Mesma data (09/11) para o fim das submissões e o início da avaliação. | CT-CNT-05, CT-CNT-07 | Baixa |
+| [#1](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/1) | O banner principal da página inicial não possui texto alternativo (`alt`). | CT-ACE-02 | Média |
+| [#2](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/2) | Links de redes sociais e botão "voltar ao topo" não possuem nome acessível. | CT-ACE-04 | Média |
+| [#3](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/3) | IDs repetidos no HTML (`navbarDropdown` e `sobre`). | CT-HTM-01 | Baixa |
+| [#4](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/4) | Categorias com nomes diferentes entre as seções 3 e 4.1 do edital. | CT-CNT-03 | Média |
+| [#5](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/5) | Contradição entre as seções 7 e 8 do edital sobre quais trabalhos são apresentados oralmente. | CT-CNT-05 | Média |
+| [#6](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/6) | Cronograma atribui o envio das apresentações aos trabalhos, e não aos autores. | CT-CNT-05 | Baixa |
+| [#7](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/7) | Flexão de gênero inconsistente no edital. | CT-CNT-05 | Baixa |
+| [#8](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/8) | Frase sobre o número de autores na apresentação repetida nas seções 8 e 11. | CT-CNT-05 | Baixa |
+| [#9](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/9) | Seção 5 não esclarece se o orientador está incluído no limite de seis autores. | CT-CNT-05 | Baixa |
+| [#10](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/10) | Mesma data (09/11) para o encerramento das submissões e o início da avaliação. | CT-CNT-05, CT-CNT-07 | Baixa |
+| [#11](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/11) | Possível incompatibilidade na abertura dos modelos de resumo baixados pelo Opera GX. | CT-DWN-04, CT-CNT-03 | Média |
+
+### Resumo por severidade
+
+| Severidade | Quantidade |
+|:---|---:|
+| Alta | 0 |
+| Média | 5 |
+| Baixa | 6 |
+| **Total** | **11** |
 
 ### Evidências dos defeitos
 
-As evidências estão anexadas diretamente nas respectivas Issues do GitHub:
+Os registros dos defeitos estão organizados nas respectivas Issues do GitHub:
 
-- **Issues #1 a #3:** prints das reprovações dos testes automatizados.
-- **Issues #4 a #10:** prints dos trechos do edital com o problema destacado.
+- **Issues #1 a #3:** defeitos identificados durante os testes automatizados.
+- **Issues #4 a #10:** inconsistências identificadas durante a análise do edital.
+- **Issue #11:** problema observado na abertura dos modelos utilizando Opera GX.
 
-Os prints permitem visualizar os erros identificados durante a execução dos testes.
+As evidências dos testes manuais também estão organizadas no diretório `docs/07-evidencias/`.
 
 ---
 
-## Ainda pendente
+## Casos de teste não executados e bloqueados
 
-As seguintes atividades permanecem pendentes:
+Nem todos os casos planejados puderam ser executados durante o desenvolvimento do trabalho.
 
-- Testes de login com conta própria (CT-LOG-02 e CT-LOG-03).
-- Testes de responsividade em tablet e rotação do celular.
-- Verificação com Lighthouse e validador W3C.
-- Repetição da suíte de testes nos navegadores Firefox e Edge.
+| Grupo | Casos de teste | Situação |
+|:---|:---|:---|
+| Login | CT-LOG-02 e CT-LOG-03 | Não executados por dependerem de credenciais e variáveis de ambiente. |
+| Responsividade | CT-RSP-03 e CT-RSP-04 | Testes específicos de tablet e rotação do celular não executados. |
+| Compatibilidade | CT-CMP-01, CT-CMP-02 e CT-CMP-03 | A suíte automatizada foi executada no Chrome. Firefox e Edge não foram testados. |
+| Qualidade | CT-ACE-03 e CT-HTM-02 | Verificações com Lighthouse e validador W3C não executadas. |
+| Submissão | CT-SUB-01 a CT-SUB-32 | Bloqueados devido ao encerramento do prazo de submissão do SIPE. |
 
-**Casos de submissão (CT-SUB):** bloqueados, porque o prazo de envio do SIPE já encerrou e não foram criadas submissões de teste no sistema real.
+Os casos não executados não foram contabilizados como aprovados.
 
 ---
 
@@ -105,16 +159,15 @@ As seguintes atividades permanecem pendentes:
 
 | Diretório/Arquivo | Descrição |
 |:---|:---|
-| `docs/` | Documentação do projeto (etapas 1 a 4, guia Git, automação e evidências). |
-| `src/test/` | Testes automatizados em Java (JUnit 5 + Selenium). |
-| `evidencias/` | Pasta local para armazenar prints gerados durante a execução dos testes. |
-| `pom.xml` | Configuração do Maven. |
+| `README.md` | Apresentação geral do projeto. |
+| `docs/` | Documentação, requisitos, planejamento, casos de teste e relatórios. |
+| `docs/07-evidencias/` | Evidências dos testes manuais. |
+| `src/test/` | Testes automatizados em Java, utilizando JUnit 5 e Selenium. |
+| `evidencias/` | Pasta local para armazenar prints gerados durante os testes automatizados. |
+| `relatorios/` | Pasta local para armazenar relatórios gerados pela automação. |
+| `pom.xml` | Configuração das dependências e execução pelo Maven. |
 
-**Observação sobre as evidências:** os prints referentes aos defeitos estão anexados diretamente nas Issues. Os prints dos testes manuais de navegação e downloads estão em `docs/07-evidencias/`.
-
-A pasta `evidencias/`, utilizada para armazenar os prints gerados durante a execução dos testes automatizados, não é versionada no Git.
-
-A pasta `relatorios/`, utilizada para armazenar tabelas de resultados geradas pelos testes, também não é versionada.
+As pastas locais `evidencias/` e `relatorios/`, geradas durante a execução automatizada, não são versionadas no Git.
 
 ---
 
@@ -123,43 +176,50 @@ A pasta `relatorios/`, utilizada para armazenar tabelas de resultados geradas pe
 ### Pré-requisitos
 
 - JDK 17 ou superior.
-- Maven (já incluso no IntelliJ IDEA).
+- Maven.
 - Google Chrome.
+- IntelliJ IDEA ou outra IDE compatível com Java e Maven.
 
-### Comandos
-
-Executar todos os testes no Chrome, sem abrir a janela do navegador:
+### Executar todos os testes no Chrome
 
 ```bash
 mvn test
 ```
 
-Executar os testes com o navegador visível:
+### Executar os testes com o navegador visível
 
 ```bash
 mvn test -Dheadless=false
 ```
 
-Executar os testes utilizando Firefox:
+### Executar os testes utilizando Firefox
 
 ```bash
 mvn test -Dbrowser=firefox
 ```
 
-Executar os testes utilizando Edge:
+### Executar os testes utilizando Edge
 
 ```bash
 mvn test -Dbrowser=edge
 ```
 
-Os detalhes sobre a automação e as variáveis de ambiente necessárias para os testes de login com conta própria estão documentados em `docs/06-automacao.md`.
+Os comandos para Firefox e Edge estão disponíveis para reprodução dos testes, mas suas execuções não foram realizadas nesta etapa do projeto.
+
+Os detalhes sobre a automação e as variáveis de ambiente necessárias para os testes de login estão documentados em [06-automacao.md](docs/06-automacao.md).
 
 ---
 
-## Aviso ético
+## Conclusão
 
-Os testes foram realizados em um sistema real.
+A execução dos testes automatizados e manuais permitiu avaliar diferentes aspectos do site oficial do XIV SIPE FADERGS 2026, incluindo navegação, acessibilidade, downloads, consistência de informações, login, responsividade e desempenho.
 
-Não foram criadas inscrições falsas, nem foram realizados testes de carga ou de segurança ofensivos.
+Das 31 execuções automatizadas, 25 foram aprovadas, três foram reprovadas e três foram ignoradas.
 
-Os casos que exigiriam registros reais estão identificados como **Bloqueados**, respeitando o funcionamento do sistema e o encerramento do prazo de submissão.
+Os testes manuais complementaram a automação, permitindo identificar inconsistências no edital e uma possível incompatibilidade na abertura dos modelos de resumo utilizando Opera GX.
+
+Ao todo, foram registradas 11 ocorrências, classificadas de acordo com sua severidade e relacionadas aos respectivos casos de teste.
+
+Os resultados demonstram a importância da combinação entre testes automatizados e manuais para identificar problemas que podem afetar a experiência dos usuários e a qualidade do sistema.
+
+Os casos não executados e bloqueados foram registrados na documentação, respeitando as limitações encontradas durante o desenvolvimento do trabalho.
