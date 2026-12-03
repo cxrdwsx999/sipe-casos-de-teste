@@ -1,4 +1,4 @@
-# 03 — Casos de Teste
+# 03 — Casos de Teste 
 
 Modalidade escolhida pelo grupo: **Resumo simples** (350 a 500 palavras, até 5 palavras-chave, .docx, apresentação oral de 5 minutos).
 Os casos do Resumo expandido (CT-SUB-09 a 13) ficam como `Fora do escopo`.
