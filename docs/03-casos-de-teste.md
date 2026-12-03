@@ -107,18 +107,19 @@ No Chrome, a automação registrou **25 execuções aprovadas, 3 reprovadas e 3 
 |---|---|---|---|---|---|---|
 | CT-RSP-01 | RNF01 | Layout em celular (360 px) | Abrir o site no modo responsivo | Sem rolagem horizontal; texto legível | A | Aprovado |
 | CT-RSP-02 | RNF01 | Menu em tela pequena | Abrir menu e submenus (Modelos, Edições) | Menu abre e todos os itens são clicáveis | A | Aprovado |
-| CT-RSP-03 | RNF01 | Layout em tablet (768 px) | Abrir no modo responsivo | Layout organizado | M | Não executado |
-| CT-RSP-04 | RNF01 | Rotação do celular | Girar para paisagem | Conteúdo se adapta | B | Não executado |
-| CT-CMP-01 | RNF02 | Chrome | Executar CT-NAV-01 a 08 | Mesmo resultado esperado | A | Não executado |
-| CT-CMP-02 | RNF02 | Firefox | Executar CT-NAV-01 a 08 | Mesmo resultado esperado | A | Não executado |
-| CT-CMP-03 | RNF02 | Edge | Executar CT-NAV-01 a 08 | Mesmo resultado esperado | M | Não executado |
+| CT-RSP-03 | RNF01 | Layout em tablet (768 px) | Abrir no modo responsivo | Layout organizado | M | Aprovado |
+| CT-RSP-04 | RNF01 | Rotação do celular | Girar para paisagem | Conteúdo se adapta | B | Aprovado |
+| CT-CMP-01 | RNF02 | Chrome | Executar CT-NAV-01 a 08 | Mesmo resultado esperado | A | Aprovado |
+| CT-CMP-02 | RNF02 | Firefox | Executar CT-NAV-01 a 08 | Mesmo resultado esperado | A | Aprovado |
+| CT-CMP-03 | RNF02 | Edge | Executar CT-NAV-01 a 08 | Mesmo resultado esperado | M | Aprovado |
+| CT-CMP-04 | RNF02 (cobertura adicional) | Opera GX | Executar CT-NAV-01 a 08 | Mesmo resultado esperado | M | Aprovado |
 | CT-DES-01 | RNF03 | Tempo de carregamento | Medir no DevTools (aba Network) ou Lighthouse | Página inicial carrega em até 3 s | M | Aprovado |
 | CT-ACE-01 | RNF05 | Navegação por teclado | Percorrer o menu com Tab e Enter | Todos os itens alcançáveis, foco visível | M | Aprovado |
 | CT-ACE-02 | RNF05 | Texto alternativo no banner | Inspecionar a imagem do banner | Atributo `alt` descritivo presente | M | Reprovado ([#1](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/1)) |
-| CT-ACE-03 | RNF05 | Contraste de cores | Rodar Lighthouse (Accessibility) | Sem falhas de contraste graves | B | Não executado |
+| CT-ACE-03 | RNF05 | Contraste de cores | Rodar Lighthouse (Accessibility) | Sem falhas de contraste graves | B | Aprovado |
 | CT-ACE-04 | RNF05 | Links só com ícone têm nome acessível | Inspecionar ícones de redes sociais e botão "voltar ao topo" | Cada link tem texto, aria-label ou title | M | Reprovado ([#2](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/2)) |
 | CT-HTM-01 | RNF05 | IDs únicos no HTML | Consultar ids repetidos no console ou rodar o teste automatizado | Nenhum id repetido (a análise do HTML apontou `navbarDropdown` e `sobre`) | B | Reprovado ([#3](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/3)) |
-| CT-HTM-02 | RNF05 | HTML válido | Validar a home em validator.w3.org | Sem erros de marcação (a análise apontou `<a>` sem fechamento ao lado dos botões de modelo) | B | Não executado |
+| CT-HTM-02 | RNF05 | HTML válido | Validar a home em validator.w3.org | Sem erros de marcação (a análise apontou `<a>` sem fechamento ao lado dos botões de modelo) | B | Reprovado |
 | CT-SEG-01 | — | Uso de HTTPS | Verificar o cadeado e tentar `http://` | Conexão segura; http redireciona para https | M | Aprovado |
 
 ## Observações sobre a execução
@@ -131,5 +132,7 @@ No Chrome, a automação registrou **25 execuções aprovadas, 3 reprovadas e 3 
 - **CT-CNT-06.** O caso original compara as regras de palavras-chave do edital e do modelo de Resumo Simples. O relatório descreve erros na verificação de links. O resultado da comparação planejada e a relação com a Issue #11 seguem em análise.
 - **CT-CNT-07.** A automação ignorou o caso porque não identificou as datas. A conferência manual encontrou 09/11 como data de encerramento das submissões e de início da avaliação, sem horários especificados. Falta confirmar o comunicado oficial de prorrogação para 15/11 e concluir a comparação entre as fontes. [#10](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/10)
 - **Login.** A automação ignorou o CT-LOG-02 por falta de credenciais configuradas e o CT-LOG-03 por falta de `SIPE_TENTAR_LOGIN_INVALIDO`. O teste manual registrou mensagem para dados inválidos, com dados de entrada insuficientes para confirmar os cenários específicos de senha incorreta (CT-LOG-03) e usuário inexistente (CT-LOG-04). A opção “Esqueci minha senha...” foi localizada no CT-LOG-08.
-- **Verificações pendentes.** Os testes sob responsabilidade de Arthur seguem como `Não executado`. A execução no Chrome cobre casos de navegação individuais. A verificação dedicada de compatibilidade segue pendente, assim como as execuções em Firefox e Edge, os testes específicos de tablet e rotação, o Lighthouse e o validador W3C.
+- **Rodada manual de Arthur Marques Sartori.** CT-RSP-03, CT-RSP-04 e CT-ACE-03 foram aprovados. A sequência CT-NAV-01 a CT-NAV-08 foi aprovada no Firefox (CT-CMP-02), Edge (CT-CMP-03) e Opera GX (CT-CMP-04). O Opera GX amplia a cobertura descrita no RNF02. As [capturas de Arthur](07-evidencias/Arthur%20S/) estão no repositório. O arquivo do Edge, `CT-CMP-02 Edge.png`, corresponde ao CT-CMP-03.
+- **CT-HTM-02.** O Nu HTML Checker apontou erros de marcação na página inicial, incluindo uso de `aria-labelledby` em um `div` na linha 85 e duplicação do ID `navbarDropdown` na linha 97. A [captura do validador](07-evidencias/Arthur%20S/CT-HTM-02%20URL.png) registra a reprovação manual. A [Issue #3](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/3) já documenta o ID duplicado.
+- **CT-CMP-01.** A equipe confirmou a execução manual e a aprovação de CT-NAV-01 a CT-NAV-08 no Chrome. A [captura do Chrome](07-evidencias/Arthur%20S/CT-CMP-01%20Chrome.png) documenta o carregamento da página inicial.
 - **Submissão.** Os casos aplicáveis dependem do prazo, de acesso à plataforma real ou das condições de uma submissão real. O prazo encerrou e o relatório registra que não foram criadas submissões de teste. CT-SUB-18 requer acesso ao fluxo após o encerramento, CT-SUB-19 depende do período anterior à abertura e CT-SUB-28 depende de aprovação. CT-SUB-09 a CT-SUB-13 permanecem fora do escopo.
