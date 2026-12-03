@@ -1,4 +1,4 @@
-# 06 — Automação dos testes (Java + Maven + JUnit 5 + Selenium)
+# 06 — Automação dos testes (Java + Maven + JUnit 5 + Selenium) 
 
 Parte dos casos documentados em [03-casos-de-teste.md](03-casos-de-teste.md) foi implementada por meio de testes automatizados.
 
