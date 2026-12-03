@@ -183,13 +183,14 @@ Os testes manuais de login apresentaram resultados satisfatórios nas funcionali
 |:---|:---|:---:|
 | CT-RSP-03 | Layout organizado em tablet emulado a 768 px. | Aprovado |
 | CT-RSP-04 | O conteúdo se adaptou à rotação do celular. | Aprovado |
+| CT-CMP-01 | Sequência CT-NAV-01 a CT-NAV-08 executada manualmente e aprovada no Chrome. | Aprovado |
 | CT-CMP-02 | Sequência CT-NAV-01 a CT-NAV-08 aprovada no Firefox. | Aprovado |
 | CT-CMP-03 | Sequência CT-NAV-01 a CT-NAV-08 aprovada no Edge. | Aprovado |
 | CT-CMP-04 | Sequência CT-NAV-01 a CT-NAV-08 aprovada no Opera GX. | Aprovado |
 | CT-ACE-03 | Verificação de contraste com Lighthouse aprovada. | Aprovado |
 | CT-HTM-02 | O Nu HTML Checker apontou erros de marcação na página inicial, incluindo uso de `aria-labelledby` em um `div` (linha 85) e duplicação do ID `navbarDropdown` (linha 97). | Reprovado |
 
-A captura informada para CT-HTM-02 é `CT-HTM-02-validador.png`, com inclusão no diretório de evidências ainda pendente. A [Issue #3](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/3) já documenta o ID duplicado. CT-CMP-04 identifica a verificação manual adicional no Opera GX.
+As [evidências da rodada de Arthur](07-evidencias/Arthur%20S/) incluem a [captura do validador](07-evidencias/Arthur%20S/CT-HTM-02%20URL.png), que documenta a reprovação do CT-HTM-02, e a [captura do Chrome](07-evidencias/Arthur%20S/CT-CMP-01%20Chrome.png), que mostra o carregamento inicial. A equipe confirmou a aprovação da sequência completa de navegação no Chrome. A [Issue #3](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/3) já documenta o ID duplicado. O arquivo `CT-CMP-02 Edge.png` corresponde ao CT-CMP-03. CT-CMP-04 registra a verificação manual adicional no Opera GX.
 
 ---
 
@@ -251,7 +252,6 @@ Alguns casos de teste previstos no planejamento não foram executados ou ficaram
 |---|---|---|---|
 | Login | CT-LOG-02 | Ignorado na automação | Depende de credenciais válidas e configuração das variáveis de ambiente. |
 | Login | CT-LOG-03 | Ignorado na automação | A variável necessária para a execução não foi definida. A verificação manual de dados inválidos foi realizada separadamente. |
-| Compatibilidade | CT-CMP-01 | Sem confirmação manual | A suíte automatizada no Chrome cobre casos de navegação individuais. |
 | Submissão | CT-SUB-01 a CT-SUB-08 e CT-SUB-14 a CT-SUB-32 | Bloqueados | Dependem do prazo, de acesso ao sistema real ou das condições de uma submissão real. O prazo encerrou e não foram criadas submissões de teste. |
 | Submissão | CT-SUB-09 a CT-SUB-13 | Fora do escopo | Casos de submissão de Resumo Expandido. |
 
@@ -305,6 +305,6 @@ Ao todo, foram registradas 11 ocorrências no GitHub, sendo cinco classificadas 
 
 De maneira geral, as principais funcionalidades avaliadas apresentaram resultados satisfatórios, embora existam pontos que necessitam de correção para melhorar a acessibilidade, a clareza das informações e a experiência dos usuários.
 
-Na rodada manual de Arthur, foram aprovadas as verificações de tablet, rotação do celular, contraste e navegação em Firefox, Edge e Opera GX. A validação do HTML da página inicial foi reprovada. Os casos de submissão aplicáveis ficaram bloqueados. CT-SUB-09 a CT-SUB-13 permanecem fora do escopo.
+Na rodada manual de Arthur, foram aprovadas as verificações de tablet, rotação do celular, contraste e navegação em Chrome, Firefox, Edge e Opera GX. A validação do HTML da página inicial foi reprovada. Os casos de submissão aplicáveis ficaram bloqueados. CT-SUB-09 a CT-SUB-13 permanecem fora do escopo.
 
 A combinação entre testes automatizados e manuais demonstrou a importância da utilização de diferentes estratégias de teste, permitindo identificar problemas que poderiam passar despercebidos caso fosse utilizada apenas uma forma de avaliação.
