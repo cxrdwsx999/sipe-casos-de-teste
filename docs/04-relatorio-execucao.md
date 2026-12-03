@@ -92,12 +92,14 @@ As evidências estão armazenadas em `docs/07-evidencias/gabriel/`, com arquivos
 |---|---|---|---|
 | CT-NAV-07 | Verificação do retorno à página inicial por meio do logotipo ou título do evento. | Aprovado* | Arquivo 1 |
 | CT-NAV-08 | Verificação dos links das redes sociais: Instagram, LinkedIn, Facebook e X (Twitter). | Aprovado* | Arquivos 2 a 6 |
-| CT-DWN-04 | Edital e modelos de Pôster, Resumo Simples e Resumo Expandido baixados e abertos corretamente. Os links direcionaram para os respectivos documentos. | Aprovado | Arquivos 7 a 10 |
-| CT-DWN-05 | O edital e todos os modelos apresentam identificação correspondente à edição de 2026 do XIV SIPE FADERGS. | Aprovado | Arquivos 11 a 14 |
+| CT-DWN-04 | Os três modelos correspondem à edição XIV SIPE 2026. | Aprovado | Arquivos 12 a 14 |
+| CT-DWN-05 | Os documentos abriram no ambiente com Chrome. Falta comprovar que os três botões da página inicial entregam os mesmos arquivos do menu Modelos. | Em análise | Arquivos 7 a 10 documentam a abertura |
 
 \* Resultados registrados conforme a execução manual, com evidências disponíveis para conferência.
 
 #### Relação das evidências — Gabriel
+
+Os nomes dos arquivos mantêm os IDs usados na coleta. Os arquivos 7 a 10 documentam a abertura, o 11 identifica a edição do edital e os arquivos 12 a 14 sustentam a aprovação do CT-DWN-04 conforme o objetivo original.
 
 | **Nº** | **Arquivo** | **Descrição** |
 |---:|---|---|
@@ -111,9 +113,9 @@ As evidências estão armazenadas em `docs/07-evidencias/gabriel/`, com arquivos
 | 8 | `8-CT-DWN-04 POSTER.png` | Download e abertura do modelo de Pôster. |
 | 9 | `9-CT-DWN-04 RESUMO EXPANDIDO.png` | Download e abertura do modelo de Resumo Expandido. |
 | 10 | `10-CT-DWN-04 RESUMO SIMPLES.png` | Download e abertura do modelo de Resumo Simples. |
-| 11 | `11-CT-DWN-05 EDITAL.png` | Verificação da edição no edital. |
-| 12 | `12-CT-DWN-05 RESUMO SIMPLES.png` | Verificação da edição no modelo de Resumo Simples. |
-| 13 | `13-CT-DWN-05 RESUMO EXPANDIDO.png` | Verificação da edição no modelo de Resumo Expandido. |
+| 11 | `11-CT-DWN-05  EDITAL.png` | Verificação da edição no edital. |
+| 12 | `12-CT-DWN-05  RESUMO SIMPLES.png` | Verificação da edição no modelo de Resumo Simples. |
+| 13 | `13-CT-DWN-05  RESUMO EXPANDIDO.png` | Verificação da edição no modelo de Resumo Expandido. |
 | 14 | `14-CT-DWN-05 POSTER.png` | Verificação da edição no modelo de Pôster. |
 
 ---
@@ -124,16 +126,16 @@ As evidências estão armazenadas em `docs/07-evidencias/gabriel/`, com arquivos
 
 | **ID** | **Resultado obtido** | **Status** | **Defeito** |
 |---|---|---|---|
-| CT-CNT-03 | Exigências do edital conferidas. As exigências correspondentes nos modelos não puderam ser comparadas devido aos problemas de abertura dos arquivos no ambiente utilizado. As categorias apresentam nomes diferentes entre as seções 3 e 4.1 do edital. | Reprovado | #4, #11 |
+| CT-CNT-03 | Exigências do edital conferidas. As exigências correspondentes nos modelos não puderam ser comparadas devido aos problemas de abertura dos arquivos no ambiente utilizado. As categorias apresentam nomes diferentes entre as seções 3 e 4.1 do edital. | Reprovado | #4 |
 | CT-CNT-05 | Foram identificados problemas de escrita, clareza e consistência no edital. A análise dos modelos foi limitada pelos problemas de abertura dos arquivos. | Reprovado | #5 a #10 |
-| CT-CNT-06 | Foram registrados dois erros durante a verificação dos links dos documentos, possivelmente relacionados aos problemas de abertura dos modelos de Resumo Simples e Resumo Expandido. | Reprovado | #11 (associação a confirmar) |
-| CT-CNT-07 | Datas conferidas manualmente no cronograma do edital. O encerramento das submissões e o início do período de avaliação estão previstos para 09/11. | Verificado com ressalva | #10 |
+| CT-CNT-06 | O registro descreve erros durante uma verificação de links. O caso original pede a comparação das regras de palavras-chave do edital e do modelo de Resumo Simples. O resultado dessa comparação segue pendente. | Em análise | — |
+| CT-CNT-07 | Datas conferidas manualmente no cronograma do edital. O encerramento das submissões e o início do período de avaliação estão previstos para 09/11. Falta confirmar o comunicado oficial de prorrogação para 15/11 e concluir a comparação entre as fontes. | Verificado com ressalva | #10 |
 
 #### Testes de downloads
 
 | **ID** | **Resultado obtido** | **Status** | **Defeito** |
 |---|---|---|---|
-| CT-DWN-04 | Os modelos de Resumo Simples e Resumo Expandido (.docx) foram baixados utilizando Opera GX, mas apresentaram problemas de abertura no ambiente utilizado. | Reprovado | #11 |
+| Abertura dos modelos de resumo | Breno baixou os dois modelos pelo Opera GX. O Windows ofereceu apenas o Bloco de Notas e o Opera como opções de abertura, e a tentativa exibiu caracteres incompreensíveis. | Em análise | #11 |
 
 #### Comparação dos resultados de downloads
 
@@ -146,13 +148,13 @@ Durante os testes manuais, foram observados resultados diferentes entre os ambie
 | Gabriel Cardoso Possamai | Google Chrome | Todos os documentos foram baixados e abertos corretamente. |
 | Breno Paiva Pinter | Opera GX | Os modelos de Resumo Simples e Resumo Expandido foram baixados, mas apresentaram problemas de abertura. |
 
-A ocorrência foi registrada na Issue #11 como uma possível incompatibilidade relacionada ao navegador utilizado.
+A Issue #11 segue aberta. Falta evidência da ocorrência no ambiente de Breno. A causa técnica e a hipótese de incompatibilidade com o Opera GX permanecem sem confirmação.
 
 A causa técnica ainda não foi confirmada, pois os testes foram realizados em ambientes diferentes.
 
 Os resultados individuais foram mantidos para representar corretamente as condições observadas durante cada execução.
 
-Os dois erros registrados no CT-CNT-06 podem estar relacionados à mesma ocorrência. Essa associação necessita de confirmação, uma vez que os problemas de abertura dos arquivos não comprovam, por si só, falhas nos links.
+O relato de erros na verificação de links carece de evidência que o associe à Issue #11.
 
 #### Testes de login
 
@@ -192,7 +194,7 @@ Durante a execução dos testes automatizados e manuais, foram registradas 11 oc
 | 8 | Repetição da informação sobre a quantidade de autores responsáveis pela apresentação nas seções 8 e 11 do edital. | CT-CNT-05 | Baixa | [#8](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/8) |
 | 9 | A seção 5 do edital limita o trabalho a seis autores, mas não esclarece se o orientador está incluído nesse limite. | CT-CNT-05 | Baixa | [#9](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/9) |
 | 10 | O encerramento das submissões e o início das avaliações estão previstos para a mesma data (09/11), sem esclarecimento dos horários. | CT-CNT-05, CT-CNT-07 | Baixa | [#10](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/10) |
-| 11 | Os modelos de Resumo Simples e Resumo Expandido apresentaram problemas de abertura no ambiente que utilizava Opera GX. No ambiente com Google Chrome, os documentos abriram corretamente. Possível incompatibilidade, com causa técnica ainda não confirmada. | CT-DWN-04, CT-CNT-03 e possível relação com CT-CNT-06 | Média | [#11](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/11) |
+| 11 | Problema relatado na abertura dos modelos de resumo no ambiente de Breno. Causa em investigação. | Ocorrência de abertura que limitou a comparação no CT-CNT-03 | Média | [#11](https://github.com/cxrdwsx999/sipe-casos-de-teste/issues/11) |
 
 ### Classificação por severidade
 
@@ -232,21 +234,22 @@ Alguns casos de teste previstos no planejamento não foram executados ou ficaram
 
 | **Grupo** | **Casos de teste** | **Status** | **Observação** |
 |---|---|---|---|
-| Login | CT-LOG-02 | Não executado | Depende de credenciais válidas e configuração das variáveis de ambiente. |
+| Login | CT-LOG-02 | Ignorado na automação | Depende de credenciais válidas e configuração das variáveis de ambiente. |
 | Login | CT-LOG-03 | Ignorado na automação | A variável necessária para a execução não foi definida. A verificação manual de dados inválidos foi realizada separadamente. |
 | Responsividade | CT-RSP-03 e CT-RSP-04 | Não executados | Verificações específicas em tablet e rotação do celular. |
-| Compatibilidade | CT-CMP-01, CT-CMP-02 e CT-CMP-03 | Parcialmente verificado | A suíte automatizada foi executada no Google Chrome. As execuções em Firefox e Edge não foram realizadas. |
+| Compatibilidade | CT-CMP-01, CT-CMP-02 e CT-CMP-03 | Não executados | A suíte no Chrome cobre casos de navegação individuais. As verificações dedicadas de compatibilidade seguem pendentes. |
 | Qualidade | CT-ACE-03 | Não executado | Verificação de acessibilidade utilizando Lighthouse. |
 | Qualidade | CT-HTM-02 | Não executado | Verificação utilizando o validador HTML do W3C. |
-| Submissão | CT-SUB-01 a CT-SUB-32 | Bloqueados | O prazo de submissão do SIPE foi encerrado e não foram criadas submissões de teste no sistema real. |
+| Submissão | CT-SUB-01 a CT-SUB-08 e CT-SUB-14 a CT-SUB-32 | Bloqueados | Dependem do prazo, de acesso ao sistema real ou das condições de uma submissão real. O prazo encerrou e não foram criadas submissões de teste. |
+| Submissão | CT-SUB-09 a CT-SUB-13 | Fora do escopo | Casos de submissão de Resumo Expandido. |
 
-Os testes não executados e bloqueados não foram contabilizados como aprovados.
+Os testes atribuídos a Arthur seguem como `Não executado`.
 
 ---
 
 ## Pontos verificados na análise
 
-- **Edição do evento:** confirmada a numeração "XIV" e a correspondência dos documentos à edição de 2026, conforme os casos CT-CNT-01 e CT-DWN-05.
+- **Edição do evento:** confirmada a numeração "XIV" e a correspondência dos documentos à edição de 2026, conforme os casos CT-CNT-01 e CT-DWN-04.
 
 - **Categorias:** foram identificadas inconsistências entre as categorias apresentadas nas seções 3 e 4.1 do edital, registradas na Issue #4.
 
@@ -256,7 +259,7 @@ Os testes não executados e bloqueados não foram contabilizados como aprovados.
 
 - **Modelos de resumo:** foram baixados e abertos corretamente no ambiente com Google Chrome, mas apresentaram problemas de abertura no ambiente com Opera GX. A ocorrência foi registrada na Issue #11.
 
-- **Links dos documentos:** foram registrados dois erros no CT-CNT-06, possivelmente relacionados à ocorrência da Issue #11. A associação ainda necessita de confirmação.
+- **Palavras-chave** — CT-CNT-06 segue em análise porque o registro de execução descreve uma verificação de links. A comparação planejada entre o edital e o modelo segue pendente.
 
 - **Navegação:** os links das redes sociais e o retorno à página inicial foram verificados manualmente.
 
@@ -286,13 +289,13 @@ Os testes manuais complementaram os resultados da automação, permitindo identi
 
 Em relação aos downloads, todos os documentos foram baixados e abertos corretamente no ambiente que utilizava Google Chrome. Entretanto, no ambiente que utilizava Opera GX, os modelos de Resumo Simples e Resumo Expandido apresentaram problemas de abertura.
 
-Essa ocorrência foi registrada na Issue #11 como uma possível incompatibilidade, cuja causa técnica ainda não foi confirmada. Os resultados individuais foram preservados para representar corretamente as condições observadas durante os testes.
+A Issue #11 segue aberta enquanto a causa permanece em investigação.
 
 Ao todo, foram registradas 11 ocorrências no GitHub, sendo cinco classificadas com severidade média e seis com severidade baixa.
 
 De maneira geral, as principais funcionalidades avaliadas apresentaram resultados satisfatórios, embora existam pontos que necessitam de correção para melhorar a acessibilidade, a clareza das informações e a experiência dos usuários.
 
-Os testes específicos de responsividade em tablet e rotação do celular, as verificações com Lighthouse e o validador W3C, além das execuções em Firefox e Edge, permaneceram não executados. Os casos relacionados à submissão de trabalhos ficaram bloqueados devido ao encerramento do prazo do evento.
+Os testes específicos de responsividade em tablet e rotação do celular, as verificações com Lighthouse e o validador W3C, além das execuções em Firefox e Edge, permaneceram não executados. Os casos de submissão aplicáveis ficaram bloqueados. CT-SUB-09 a CT-SUB-13 permanecem fora do escopo.
 
 A combinação entre testes automatizados e manuais demonstrou a importância da utilização de diferentes estratégias de teste, permitindo identificar problemas que poderiam passar despercebidos caso fosse utilizada apenas uma forma de avaliação.
 
