@@ -6,7 +6,7 @@ A automação complementa os testes manuais, permitindo executar verificações 
 
 Os casos que dependem de interpretação de conteúdo, inspeção visual, acesso autenticado ou submissão de trabalhos possuem limitações específicas de execução.
 
----
+--- 
 
 ## 1. Objetivos da automação
 
